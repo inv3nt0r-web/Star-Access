@@ -541,11 +541,17 @@
           form.style.display = 'none';
           successMsg.style.display = 'block';
         } else {
-          btn.textContent = 'Try again';
-          btn.disabled = false;
+          mailFallback();
         }
       } catch {
-        btn.textContent = 'Try again';
+        mailFallback();
+      }
+      function mailFallback() {
+        const lines = [];
+        for (const [k, v] of new FormData(form).entries()) { if (v && !String(k).startsWith('_')) lines.push(k + ': ' + v); }
+        const body = 'Hi STARACCES team,\n\nI want to join FREISTARS:\n\n' + lines.join('\n') + '\n';
+        window.location.href = 'mailto:info@staracces.com?subject=' + encodeURIComponent('FREISTARS application') + '&body=' + encodeURIComponent(body);
+        btn.textContent = 'Your email app opened – just hit send ✓';
         btn.disabled = false;
       }
     });
