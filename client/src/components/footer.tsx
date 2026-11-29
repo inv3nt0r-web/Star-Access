@@ -71,6 +71,31 @@ export function Footer() {
               >
                 Contact
               </Link>
+              <a
+                href="https://www.freistars.com/"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-freistars"
+              >
+                FREISTARS Creator Program
+              </a>
+              <a
+                href="https://www.instagram.com/staracces"
+                target="_blank"
+                rel="noopener"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-instagram"
+              >
+                Instagram
+              </a>
+              <a
+                href="https://www.tiktok.com/@staracces"
+                target="_blank"
+                rel="noopener"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-tiktok"
+              >
+                TikTok
+              </a>
               <Link
                 href="/imprint"
                 className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
