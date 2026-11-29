@@ -234,7 +234,7 @@ export function PremierPassSection() {
                     data-testid="button-premier-upgrade"
                   >
                     <Crown className="mr-2 h-3.5 w-3.5" />
-                    Upgrade to Insider Pass &mdash; $149
+                    Upgrade to Insider Pass &mdash; $99
                   </Button>
                 </div>
               </div>

@@ -14,7 +14,7 @@ const timeline = [
 const tiers = [
   {
     name: "Early Bird",
-    price: 129,
+    price: 149,
     icon: Zap,
     badge: "Pre-Order",
     featured: false,
@@ -38,7 +38,7 @@ const tiers = [
     featured: true,
     description: "The complete package: your JB5 unit plus unprecedented insider access.",
     perks: [
-      "1x JB5 Pre-Order included ($129 value)",
+      "1x JB5 Pre-Order included ($149 value)",
       "Priority shipping + 2-year extended warranty",
       "Monthly investor-grade development reports",
       "Strategic brand partnership updates (US market launch)",
@@ -54,7 +54,7 @@ const tiers = [
   },
   {
     name: "Insider Pass",
-    price: 149,
+    price: 99,
     icon: Crown,
     badge: "Intelligence Only",
     featured: false,
@@ -69,7 +69,7 @@ const tiers = [
       "Behind-the-scenes content & prototypes",
       "Affiliate/Reseller program eligibility",
     ],
-    note: "Device not included (purchase separately at $129)",
+    note: "Device not included (purchase separately at $149)",
     url: "https://buy.stripe.com/4gM7sMa0wcKng5ld8p00004",
     buttonText: "Get Insider Access",
   },
@@ -83,7 +83,7 @@ const premiumTiers = [
     badge: "Only 10 Spots",
     description: "Partnership-level access. For serious business partners and investors who want deep involvement.",
     perks: [
-      "1x JB5 Pre-Order included ($129 value)",
+      "1x JB5 Pre-Order included ($149 value)",
       "VIP priority shipping (first batch) + 3-year warranty",
       "White-glove customer service",
       "Monthly 1-on-1 calls with founder (15 min)",
@@ -104,7 +104,7 @@ const premiumTiers = [
     badge: "Only 5 Spots",
     description: "The ultimate insider experience. Direct founder access, co-branding, and revenue share potential.",
     perks: [
-      "2x JB5 Pre-Orders included ($258 value)",
+      "2x JB5 Pre-Orders included ($298 value)",
       "Ultra-priority shipping (absolute first) + lifetime warranty",
       "Custom prototype unit with your specs",
       "Direct line to founder (WhatsApp/Signal)",
