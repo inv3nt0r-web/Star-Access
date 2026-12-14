@@ -82,12 +82,6 @@ export function FounderSection() {
                   <Badge variant="outline" className="no-default-hover-elevate no-default-active-elevate" data-testid="badge-patent">
                     Patent DE 10 2023 130 535 A1
                   </Badge>
-                  <Badge variant="outline" className="no-default-hover-elevate no-default-active-elevate" data-testid="badge-bmwk">
-                    BMWK Funded
-                  </Badge>
-                  <Badge variant="outline" className="no-default-hover-elevate no-default-active-elevate" data-testid="badge-wipano">
-                    WIPANO Program
-                  </Badge>
                 </div>
               </div>
             </div>
