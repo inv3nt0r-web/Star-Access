@@ -30,8 +30,7 @@ export function Header() {
   };
 
   const navLinks = [
-    { label: "Latest", id: "lab" },
-    { label: "How It Works", id: "solution" },
+        { label: "How It Works", id: "demo" },
     { label: "Benefits", id: "benefits" },
     { label: "Pre-Order", id: "pricing" },
     { label: "About", id: "about" },

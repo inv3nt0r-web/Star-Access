@@ -34,7 +34,7 @@ export function HeroSection() {
             className="text-center lg:text-left order-1"
           >
             <p className="text-xs uppercase tracking-[0.3em] text-white/50 mb-6 font-medium" data-testid="badge-engineering">
-              German Engineering
+              Designed in Berlin
             </p>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tight text-white leading-[1.05] mb-8" data-testid="text-hero-heading">
@@ -59,7 +59,7 @@ export function HeroSection() {
                 size="lg"
                 variant="outline"
                 className="border-white/15 text-white bg-white/5 backdrop-blur-md"
-                onClick={() => scrollTo("solution")}
+                onClick={() => scrollTo("demo")}
                 data-testid="button-hero-how"
               >
                 See How It Works

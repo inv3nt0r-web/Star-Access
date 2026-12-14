@@ -9,11 +9,6 @@ const benefits = [
     description: "You decide the ingredients and the mix. No hidden stuff from industrial packs.",
   },
   {
-    icon: Zap,
-    title: "Less effort in your daily routine",
-    description: "No more rolling session after session. JB5 prepares your mix so you can focus on your moment.",
-  },
-  {
     icon: EyeOff,
     title: "Clean and more discreet",
     description: "Everything stays inside one closed system. Less smell in your room and less chaos on your table.",
@@ -22,16 +17,6 @@ const benefits = [
     icon: CircleDot,
     title: "One-button operation",
     description: "Fill it up, push the button, done. It's that simple. No learning curve, no complicated setup.",
-  },
-  {
-    icon: Wrench,
-    title: "German precision engineering",
-    description: "Built to last with high-quality components. Reliable performance, day after day.",
-  },
-  {
-    icon: Blend,
-    title: "Works with any blend",
-    description: "Compatible with all your favorite herbs and tobacco substitutes. Full customization freedom.",
   },
 ];
 

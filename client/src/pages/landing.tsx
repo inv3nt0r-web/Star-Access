@@ -29,12 +29,27 @@ export default function Landing() {
       <Header />
       <main id="main-content" role="main">
         <HeroSection />
-        <LabUpdateSection />
-        <SolutionSection />
         <VideoShowcaseSection />
         <BenefitsSection />
-        <FounderSection />
         <PricingSection />
+        <section id="more" className="py-20 bg-background" data-testid="section-more">
+          <div className="max-w-6xl mx-auto px-6">
+            <h2 className="text-2xl font-semibold text-center mb-8">Want to know more?</h2>
+            {[
+              { id: "lab", title: "Latest from the lab", node: <LabUpdateSection /> },
+              { id: "solution", title: "How JB5 works in detail", node: <SolutionSection /> },
+              { id: "founder", title: "Meet the founder", node: <FounderSection /> },
+            ].map((m) => (
+              <details key={m.id} className="group border-t border-border/60 last:border-b">
+                <summary className="flex cursor-pointer list-none items-center justify-between py-5 text-lg font-medium">
+                  {m.title}
+                  <span className="transition-transform group-open:rotate-180">⌄</span>
+                </summary>
+                <div className="-mx-6">{m.node}</div>
+              </details>
+            ))}
+          </div>
+        </section>
       </main>
       <Footer />
     </div>

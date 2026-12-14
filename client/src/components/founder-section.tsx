@@ -62,7 +62,7 @@ export function FounderSection() {
                     He invented the JB5 entirely on his own and built the first working prototype in Pr&oacute;spera, a special economic zone in Honduras. From there, he moved to Miami and Los Angeles to build the business connections needed to scale JB5 from prototype to industrial production.
                   </p>
                   <p>
-                    The result: a patent-pending, fully automatic rolling machine backed by the German Federal Ministry for Economic Affairs (BMWK) and the WIPANO funding program, with support from Forschungszentrum J&uuml;lich. Staracces UG was founded in 2023 to bring this vision to market.
+                    The result: a patent-pending, fully automatic rolling machine, designed and developed in Berlin. Staracces UG was founded in 2023 to bring this vision to market.
                   </p>
                 </div>
 
@@ -104,7 +104,7 @@ export function FounderSection() {
           {[
             { value: "15+", label: "Years in tech & engineering", sublabel: "Siemens, AEG & Apple" },
             { value: "Wharton", label: "Entrepreneurship trained", sublabel: "Prof. Ethan Mollick" },
-            { value: "100%", label: "German engineered", sublabel: "BMWK & WIPANO funded" },
+            { value: "Berlin", label: "Designed & developed", sublabel: "Patent pending" },
           ].map((stat) => (
             <div key={stat.label} className="text-center" data-testid={`card-founder-stat-${stat.value.toLowerCase().replace(/[^a-z0-9]/g, "")}`}>
               <p className="text-4xl lg:text-5xl font-bold text-foreground tracking-tight mb-2">{stat.value}</p>

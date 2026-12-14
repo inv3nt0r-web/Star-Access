@@ -10,6 +10,7 @@ import Imprint from "@/pages/imprint";
 import Privacy from "@/pages/privacy";
 import Contact from "@/pages/contact";
 import About from "@/pages/about";
+import De from "@/pages/de";
 
 function Router() {
   return (
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/privacy" component={Privacy} />
       <Route path="/contact" component={Contact} />
       <Route path="/about" component={About} />
+      <Route path="/de" component={De} />
       <Route component={NotFound} />
     </Switch>
   );

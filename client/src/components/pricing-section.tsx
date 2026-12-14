@@ -221,7 +221,9 @@ export function PricingSection() {
           ))}
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <details className="group max-w-4xl mx-auto">
+          <summary className="cursor-pointer list-none text-center text-sm text-muted-foreground hover:text-foreground mb-8">More packages for partners &amp; investors (VIP, Co-Creator) <span className="inline-block transition-transform group-open:rotate-180">⌄</span></summary>
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {premiumTiers.map((tier, index) => (
             <motion.div
               key={tier.name}
@@ -275,6 +277,7 @@ export function PricingSection() {
             </motion.div>
           ))}
         </div>
+        </details>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}

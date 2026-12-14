@@ -139,7 +139,7 @@ export function VideoShowcaseSection() {
             Three Steps. Zero Effort.
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-demo-subtitle">
-            Load, press, done. The JB5 handles everything automatically with precision German engineering.
+            Load, press, done. The JB5 handles everything automatically.
           </p>
         </motion.div>
 

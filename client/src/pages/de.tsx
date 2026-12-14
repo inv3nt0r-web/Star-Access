@@ -1,0 +1,203 @@
+import { useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import { Footer } from "@/components/footer";
+import { ChevronDown, Check } from "lucide-react";
+import heroBackground from "@assets/IMG_1525_1771285225052.jpeg";
+import productImage from "@assets/C29A54D1-2496-4398-AC3D-1F56EB929DFB_1771286187104.png";
+
+const STRIPE_EARLY_BIRD = "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003";
+
+const schritte = [
+  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", video: "/videos/jb5-loading.mp4" },
+  { nr: "2", titel: "Knopf drücken", text: "JB5 zerkleinert, mischt und dreht von selbst.", video: "/videos/jb5-process.mp4" },
+  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", video: "/videos/jb5-result.mp4" },
+];
+
+const vorteile = [
+  { titel: "Deine Mischung", text: "Du bestimmst, was reinkommt. Keine Fertigpackung, kein Rätselraten." },
+  { titel: "Sauber und diskret", text: "Alles passiert in einem geschlossenen Gerät. Weniger Geruch, kein Krümelchaos." },
+  { titel: "Ein Knopf", text: "Befüllen, drücken, fertig. Keine Übung nötig, keine Einstellerei." },
+];
+
+const mehr = [
+  {
+    frage: "Wie weit ist JB5?",
+    antwort:
+      "Der Prototyp läuft: Display, Lichtring, Mischkammer und Steuerung arbeiten zusammen. Gerade entsteht das Aluminiumgehäuse für die erste Serie. Danach folgen CE-Zertifizierung und Produktion.",
+  },
+  {
+    frage: "Was kann ich damit drehen?",
+    antwort: "Kräuter, Tabakersatz und deine eigenen Mischungen. Nur für Erwachsene ab 18 Jahren.",
+  },
+  {
+    frage: "Was bekomme ich bei der Vorbestellung?",
+    antwort:
+      "Ein JB5 aus der ersten Serie, bevorzugten Versand, 1 Jahr Garantie, Updates zur Entwicklung bis zur Auslieferung und Kundenservice ohne Ablaufdatum. Bezahlt wird sicher über Stripe.",
+  },
+  {
+    frage: "Gibt es noch andere Pakete?",
+    antwort: "Ja, zum Beispiel mit Einblicken hinter die Kulissen und direktem Draht zum Gründer. Alle Pakete findest du auf der englischen Seite.",
+    link: { text: "Alle Pakete ansehen", href: "/#pricing" },
+  },
+  {
+    frage: "Wer steckt dahinter?",
+    antwort: "Die Staracces UG aus Berlin. Gründer Daniel Seyffarth hat JB5 erfunden und entwickelt.",
+    link: { text: "Mehr über uns", href: "/about" },
+  },
+];
+
+function useSeoDe() {
+  useEffect(() => {
+    const prevTitle = document.title;
+    const prevLang = document.documentElement.lang;
+    document.title = "JB5: Die erste vollautomatische Drehmaschine | STARACCES";
+    document.documentElement.lang = "de";
+    const desc = document.querySelector('meta[name="description"]');
+    const prevDesc = desc?.getAttribute("content") ?? "";
+    desc?.setAttribute(
+      "content",
+      "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 149 $.",
+    );
+    const canon = document.querySelector('link[rel="canonical"]');
+    const prevCanon = canon?.getAttribute("href") ?? "";
+    canon?.setAttribute("href", "https://www.staracces.com/de");
+    return () => {
+      document.title = prevTitle;
+      document.documentElement.lang = prevLang;
+      desc?.setAttribute("content", prevDesc);
+      canon?.setAttribute("href", prevCanon);
+    };
+  }, []);
+}
+
+export default function De() {
+  useSeoDe();
+  const scrollTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+
+  return (
+    <div className="min-h-screen bg-background">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-background/70 backdrop-blur-2xl border-b border-border/40">
+        <div className="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+          <a href="/de" className="text-base font-semibold tracking-tight text-foreground">STARACCES</a>
+          <nav className="flex items-center gap-4 text-sm">
+            <button onClick={() => scrollTo("so-gehts")} className="hidden sm:inline text-muted-foreground hover:text-foreground">So geht's</button>
+            <button onClick={() => scrollTo("vorbestellen")} className="hidden sm:inline text-muted-foreground hover:text-foreground">Vorbestellen</button>
+            <span className="text-muted-foreground">
+              <strong className="text-foreground">DE</strong> · <a href="/" className="hover:text-foreground" hrefLang="en">EN</a>
+            </span>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        {/* Hero */}
+        <section className="relative min-h-screen flex items-center overflow-hidden">
+          <div className="absolute inset-0">
+            <img src={heroBackground} alt="" className="w-full h-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/80 to-black/50" />
+          </div>
+          <div className="relative z-10 max-w-6xl mx-auto px-6 w-full pt-32 pb-24 grid lg:grid-cols-2 gap-12 items-center">
+            <div className="text-center lg:text-left">
+              <p className="text-xs uppercase tracking-[0.3em] text-white/50 mb-6 font-medium">Entwickelt in Berlin</p>
+              <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.05] mb-8">
+                Weniger Aufwand.
+                <br />
+                Mehr du.
+              </h1>
+              <p className="text-lg text-white/70 max-w-md mx-auto lg:mx-0 mb-10">
+                Die erste vollautomatische Drehmaschine. Befüllen, Knopf drücken, fertig.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+                <Button size="lg" onClick={() => scrollTo("vorbestellen")}>Jetzt vorbestellen</Button>
+                <Button size="lg" variant="outline" className="border-white/15 text-white bg-white/5" onClick={() => scrollTo("so-gehts")}>
+                  So geht's <ChevronDown className="ml-2 h-4 w-4" />
+                </Button>
+              </div>
+            </div>
+            <div className="flex justify-center">
+              <img src={productImage} alt="JB5 vollautomatische Drehmaschine" className="max-h-[480px] w-auto object-contain drop-shadow-2xl" />
+            </div>
+          </div>
+        </section>
+
+        {/* So geht's */}
+        <section id="so-gehts" className="py-24 bg-card">
+          <div className="max-w-6xl mx-auto px-6">
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-center mb-16">Drei Schritte. Ein Knopf.</h2>
+            <div className="grid md:grid-cols-3 gap-8">
+              {schritte.map((s) => (
+                <div key={s.nr} className="rounded-xl overflow-hidden border border-border/50 bg-background">
+                  <video src={s.video} className="w-full aspect-video object-cover" autoPlay muted loop playsInline preload="metadata" />
+                  <div className="p-6">
+                    <p className="text-xs text-muted-foreground mb-1">Schritt {s.nr}</p>
+                    <h3 className="text-xl font-semibold mb-2">{s.titel}</h3>
+                    <p className="text-muted-foreground">{s.text}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Vorteile */}
+        <section className="py-24">
+          <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10 text-center">
+            {vorteile.map((v) => (
+              <div key={v.titel}>
+                <h3 className="text-2xl font-semibold mb-3">{v.titel}</h3>
+                <p className="text-muted-foreground">{v.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Vorbestellen */}
+        <section id="vorbestellen" className="py-24 bg-card">
+          <div className="max-w-xl mx-auto px-6 text-center">
+            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Early Bird</p>
+            <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">149 $</h2>
+            <p className="text-muted-foreground mb-8">Sicher dir dein JB5 aus der ersten Serie zum Vorbestellpreis.</p>
+            <ul className="text-left inline-block space-y-2 mb-10">
+              {["JB5 aus der ersten Serie", "Bevorzugter Versand", "1 Jahr Garantie", "Updates bis zur Auslieferung"].map((p) => (
+                <li key={p} className="flex items-center gap-2"><Check className="h-4 w-4 text-primary" />{p}</li>
+              ))}
+            </ul>
+            <div>
+              <Button size="lg" asChild>
+                <a href={STRIPE_EARLY_BIRD} target="_blank" rel="noopener noreferrer">Jetzt vorbestellen</a>
+              </Button>
+            </div>
+            <p className="text-xs text-muted-foreground mt-4">Begrenzte Stückzahl zum Early-Bird-Preis. Nur ab 18.</p>
+          </div>
+        </section>
+
+        {/* Mehr erfahren */}
+        <section className="py-24">
+          <div className="max-w-2xl mx-auto px-6">
+            <h2 className="text-2xl font-semibold mb-8 text-center">Mehr erfahren</h2>
+            <div className="divide-y divide-border/60 border-y border-border/60">
+              {mehr.map((m) => (
+                <details key={m.frage} className="group py-5">
+                  <summary className="flex cursor-pointer list-none items-center justify-between font-medium">
+                    {m.frage}
+                    <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
+                  </summary>
+                  <p className="mt-3 text-muted-foreground">
+                    {m.antwort}
+                    {m.link && (
+                      <>
+                        {" "}
+                        <a href={m.link.href} className="underline hover:text-foreground">{m.link.text}</a>
+                      </>
+                    )}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  );
+}
