@@ -50,6 +50,7 @@ export function FounderSection() {
                 <p className="text-muted-foreground font-medium mb-8" data-testid="text-founder-role">
                   Founder &amp; CEO, Staracces UG
                 </p>
+                <p className="-mt-6 mb-8 text-sm"><a href="https://www.linkedin.com/in/daniel-seyffarth-723178252/" target="_blank" rel="me noopener" className="underline">LinkedIn</a></p>
 
                 <div className="space-y-5 text-muted-foreground leading-relaxed">
                   <p>
