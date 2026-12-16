@@ -34,7 +34,7 @@ export function HeroSection() {
             className="text-center lg:text-left order-1"
           >
             <p className="text-xs uppercase tracking-[0.3em] text-white/50 mb-6 font-medium" data-testid="badge-engineering">
-              Designed in Berlin
+              Engineered in Berlin. Made for LA.
             </p>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tight text-white leading-[1.05] mb-8" data-testid="text-hero-heading">
@@ -44,7 +44,7 @@ export function HeroSection() {
             </h1>
 
             <p className="text-base lg:text-lg text-white/60 max-w-md mx-auto lg:mx-0 mb-10 leading-relaxed" data-testid="text-hero-description">
-              The first fully automatic rolling machine. Fill it up, push the button, done.
+              The first fully automatic rolling machine. Your blend, rolled the same way every time. Fill it, press it, pass it on.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
@@ -53,7 +53,7 @@ export function HeroSection() {
                 onClick={() => scrollTo("pricing")}
                 data-testid="button-hero-waitlist"
               >
-                Pre-Order Now
+                Get on the First Batch
               </Button>
               <Button
                 size="lg"

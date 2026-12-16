@@ -5,18 +5,18 @@ import { SlidersHorizontal, Zap, EyeOff, CircleDot, Wrench, Blend } from "lucide
 const benefits = [
   {
     icon: SlidersHorizontal,
-    title: "Full control over what you use",
-    description: "You decide the ingredients and the mix. No hidden stuff from industrial packs.",
+    title: "Your blend. Nothing else.",
+    description: "You pick what goes in and the ratio. Know exactly what's in every roll.",
   },
   {
     icon: EyeOff,
-    title: "Clean and more discreet",
-    description: "Everything stays inside one closed system. Less smell in your room and less chaos on your table.",
+    title: "Discreet by design",
+    description: "One closed system. Clean table, no trace. Looks like a speaker, not a gadget.",
   },
   {
     icon: CircleDot,
-    title: "One-button operation",
-    description: "Fill it up, push the button, done. It's that simple. No learning curve, no complicated setup.",
+    title: "Every roll, dialed in",
+    description: "The same tight, even roll every single time. One button, no learning curve.",
   },
 ];
 
@@ -53,7 +53,7 @@ export function BenefitsSection() {
             Why JB5
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight">
-            Meet the Benefits
+            Why JB5
           </h2>
         </motion.div>
 

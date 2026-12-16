@@ -13,7 +13,7 @@ const videos = [
     alt: "JB5 with the glass lid open while herbs are added",
     step: "01",
     title: "Load",
-    description: "Fill herbs, filters and water. Close the lid.",
+    description: "Add your flower or herbs, filters and a splash of water. Close the lid.",
   },
   {
     id: "process",
@@ -21,7 +21,7 @@ const videos = [
     alt: "A finger pressing ROLL on the JB5 display",
     step: "02",
     title: "Press",
-    description: "One button press. JB5 grinds, mixes and rolls automatically.",
+    description: "One tap on ROLL. JB5 grinds, mixes and rolls on its own.",
   },
   {
     id: "result",
@@ -29,7 +29,7 @@ const videos = [
     alt: "JB5 with a finished slim roll in front",
     step: "03",
     title: "Done",
-    description: "Your perfectly rolled product is ready in seconds.",
+    description: "Rolled. Ready. Pass it on.",
   },
 ];
 
@@ -86,13 +86,13 @@ export function VideoShowcaseSection() {
           className="text-center mb-16"
         >
           <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground font-medium mb-4" data-testid="text-demo-label">
-            See It In Action
+            How It Rolls
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight mb-5" data-testid="text-demo-heading">
-            Three Steps. Zero Effort.
+            Load. Press. Pass It On.
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-demo-subtitle">
-            Load, press, done. The JB5 handles everything automatically.
+            Your flower, your ratio. JB5 grinds, mixes and rolls. You just hang out.
           </p>
         </motion.div>
 

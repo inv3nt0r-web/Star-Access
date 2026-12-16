@@ -30,6 +30,7 @@ export default function Landing() {
       <Header />
       <main id="main-content" role="main">
         <HeroSection />
+        <div className="la-warm">
         <VideoShowcaseSection />
         <BenefitsSection />
         <LifestyleSection
@@ -57,6 +58,7 @@ export default function Landing() {
             ))}
           </div>
         </section>
+        </div>
       </main>
       <Footer />
     </div>

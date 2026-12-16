@@ -7,8 +7,8 @@ import { Check, ExternalLink, Crown, Zap, Star, Briefcase, Gem, Store } from "lu
 const timeline = [
   { quarter: "Done", label: "Working Prototype", active: true },
   { quarter: "Now", label: "Early Bird Pre-Orders Open", active: true },
-  { quarter: "Next", label: "First Batch & CE Certification", active: false },
-  { quarter: "Then", label: "Full Production & Global Launch", active: false },
+  { quarter: "Next", label: "First Batch & Safety Certification", active: false },
+  { quarter: "Then", label: "First Drop: LA. Then Everywhere.", active: false },
 ];
 
 const tiers = [
@@ -18,7 +18,7 @@ const tiers = [
     icon: Zap,
     badge: "Pre-Order",
     featured: false,
-    description: "Secure your JB5 at the lowest price. Simple, no extras.",
+    description: "Lock in the lowest price. Just the machine, nothing extra.",
     perks: [
       "1x JB5 unit from the first production batch",
       "Priority shipping (before regular orders)",
@@ -28,7 +28,7 @@ const tiers = [
     ],
     note: "Limited early bird pricing",
     url: "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003",
-    buttonText: "Pre-Order Now",
+    buttonText: "Get on the First Batch",
   },
   {
     name: "Founder's Bundle",
@@ -36,11 +36,11 @@ const tiers = [
     icon: Star,
     badge: "Best Value",
     featured: true,
-    description: "The complete package: your JB5 unit plus unprecedented insider access.",
+    description: "Your JB5 plus a seat at the table for the whole build.",
     perks: [
       "1x JB5 Pre-Order included ($149 value)",
       "Priority shipping + 2-year extended warranty",
-      "Monthly investor-grade development reports",
+      "Monthly insider build reports",
       "Strategic brand partnership updates (US market launch)",
       "Hollywood production access (RESET Studios)",
       "Quarterly video Q&A with founder",
@@ -56,11 +56,11 @@ const tiers = [
     name: "Insider Pass",
     price: 99,
     icon: Crown,
-    badge: "Intelligence Only",
+    badge: "No Device",
     featured: false,
-    description: "Full insider access to the JB5 journey. No device included.",
+    description: "The whole JB5 story from the inside. No device included.",
     perks: [
-      "Monthly investor-grade development reports",
+      "Monthly insider build reports",
       "Strategic brand partnership updates (US market launch)",
       "Financial & production milestones",
       "Patent strategy & IP roadmap insights",
@@ -136,13 +136,13 @@ export function PricingSection() {
           className="text-center mb-20"
         >
           <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground font-medium mb-4" data-testid="text-pricing-label">
-            Pre-Order Now
+            First Batch
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight" data-testid="text-pricing-title">
-            What Does This Purchase Get You?
+            Pick Your Way In.
           </h2>
           <p className="text-muted-foreground mt-4 max-w-xl mx-auto text-sm" data-testid="text-pricing-subtitle">
-            More than a device. Each tier unlocks a deeper level of access to the JB5 story, community, and business opportunity.
+            First batch, limited units. Grab a JB5, or come along for the whole ride.
           </p>
         </motion.div>
 
@@ -312,7 +312,7 @@ export function PricingSection() {
               Interested in Carrying the JB5?
             </h3>
             <p className="text-sm text-muted-foreground max-w-lg mx-auto mb-3">
-              We're building a California Founding Retail Partner program â a limited group of dispensaries and specialty retailers who get priority Q4 allocation, launch partner pricing, and first access to our co-branded edition.
+              We're building a California Founding Retail Partner program: a small crew of dispensaries and specialty retailers who get priority first-batch allocation, launch partner pricing, and first access to our co-branded edition.
             </p>
             <p className="text-xs text-muted-foreground/70 mb-6">
               No upfront payment required. A letter of intent is all we need to reserve your allocation.

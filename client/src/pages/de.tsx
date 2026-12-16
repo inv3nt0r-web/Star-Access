@@ -122,6 +122,7 @@ export default function De() {
           </div>
         </section>
 
+        <div className="la-warm">
         {/* So geht's */}
         <section id="so-gehts" className="py-24 bg-card">
           <div className="max-w-6xl mx-auto px-6">
@@ -206,6 +207,7 @@ export default function De() {
             </div>
           </div>
         </section>
+      </div>
       </main>
       <Footer />
     </div>

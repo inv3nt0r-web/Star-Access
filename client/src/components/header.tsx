@@ -31,7 +31,7 @@ export function Header() {
 
   const navLinks = [
         { label: "How It Works", id: "demo" },
-    { label: "Benefits", id: "benefits" },
+    { label: "Why JB5", id: "benefits" },
     { label: "Pre-Order", id: "pricing" },
     { label: "About", id: "about" },
   ];
