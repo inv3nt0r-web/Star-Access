@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 import { motion } from "framer-motion";
 const heroBackground = "/images/hero-la.jpg";
-const productImage = "/images/jb5-step-supplies.jpg";
+const productImage = "/images/jb5-hero.jpg";
 
 export function HeroSection() {
   const scrollTo = (id: string) => {
@@ -78,7 +78,7 @@ export function HeroSection() {
             <div className="relative">
               <img
                 src={productImage}
-                alt="JB5 with everyday supplies: slim papers, activated-carbon filters and herbs"
+                alt="JB5 automatic rolling machine with its golden light ring"
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                 data-testid="img-hero-product"
               />
