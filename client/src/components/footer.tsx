@@ -96,6 +96,15 @@ export function Footer() {
               >
                 TikTok
               </a>
+              <a
+                href="https://www.youtube.com/@STARACCES"
+                target="_blank"
+                rel="noopener"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-youtube"
+              >
+                YouTube
+              </a>
               <Link
                 href="/imprint"
                 className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
