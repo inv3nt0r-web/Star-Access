@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 import { motion } from "framer-motion";
-import heroBackground from "@assets/IMG_1525_1771285225052.jpeg";
+const heroBackground = "/images/hero-la.jpg";
 const productImage = "/images/jb5-step-supplies.jpg";
 
 export function HeroSection() {
@@ -18,7 +18,7 @@ export function HeroSection() {
       <div className="absolute inset-0">
         <img
           src={heroBackground}
-          alt="JB5 product showcase background"
+          alt=""
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/80 to-black/50" />

@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
 import { ChevronDown, Check } from "lucide-react";
-import heroBackground from "@assets/IMG_1525_1771285225052.jpeg";
+const heroBackground = "/images/hero-la.jpg";
 const productImage = "/images/jb5-step-supplies.jpg";
 
 const STRIPE_EARLY_BIRD = "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003";
