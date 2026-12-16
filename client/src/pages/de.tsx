@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
 import { ChevronDown, Check } from "lucide-react";
 import heroBackground from "@assets/IMG_1525_1771285225052.jpeg";
-import productImage from "@assets/C29A54D1-2496-4398-AC3D-1F56EB929DFB_1771286187104.png";
+const productImage = "/images/jb5-step-supplies.jpg";
 
 const STRIPE_EARLY_BIRD = "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003";
 
@@ -115,7 +115,7 @@ export default function De() {
               </div>
             </div>
             <div className="flex justify-center">
-              <img src={productImage} alt="JB5 vollautomatische Drehmaschine" className="max-h-[480px] w-auto object-contain drop-shadow-2xl" />
+              <img src={productImage} alt="JB5 mit normalem Zubehör: Slim Papers, Aktivkohlefilter, Kräuter" className="max-h-[480px] w-auto object-contain rounded-2xl shadow-2xl" />
             </div>
           </div>
         </section>
