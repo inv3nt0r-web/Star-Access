@@ -25,7 +25,7 @@ export function GovernmentSection() {
             Funded by the German Government
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto" data-testid="text-government-subtitle">
-            JB5 is officially supported through federal innovation funding &mdash; validated and backed by Germany&rsquo;s top institutions for economic development and applied research.
+            JB5 is officially supported through federal innovation funding, validated and backed by Germany&rsquo;s top institutions for economic development and applied research.
           </p>
         </motion.div>
 
@@ -49,7 +49,7 @@ export function GovernmentSection() {
                     Bundesministerium f&uuml;r Wirtschaft und Klimaschutz
                   </h3>
                   <p className="text-sm text-muted-foreground mt-1">
-                    BMWK &mdash; Federal Ministry for Economic Affairs and Climate Action
+                    BMWK: Federal Ministry for Economic Affairs and Climate Action
                   </p>
                 </div>
               </div>
@@ -88,12 +88,12 @@ export function GovernmentSection() {
                     Forschungszentrum J&uuml;lich
                   </h3>
                   <p className="text-sm text-muted-foreground mt-1">
-                    J&uuml;lich Research Centre &mdash; One of Europe&rsquo;s largest interdisciplinary research institutions
+                    J&uuml;lich Research Centre: One of Europe&rsquo;s largest interdisciplinary research institutions
                   </p>
                 </div>
               </div>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Part of the Helmholtz Association, Forschungszentrum J&uuml;lich is one of Europe&rsquo;s largest research centres with over 7,000 employees &mdash; home to JUWELS, Europe&rsquo;s first exascale-class supercomputer delivering over 100 petaflops of computing power. As the appointed project management agency (Projekttr&auml;ger), they oversee Staracces&rsquo;s WIPANO funding &mdash; ensuring rigorous standards for innovation and IP development.
+                Part of the Helmholtz Association, Forschungszentrum J&uuml;lich is one of Europe&rsquo;s largest research centres with over 7,000 employees, home to JUWELS, Europe&rsquo;s first exascale-class supercomputer delivering over 100 petaflops of computing power. As the appointed project management agency (Projekttr&auml;ger), they oversee Staracces&rsquo;s WIPANO funding, ensuring rigorous standards for innovation and IP development.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Badge variant="outline" className="no-default-hover-elevate no-default-active-elevate" data-testid="badge-helmholtz">
@@ -118,7 +118,7 @@ export function GovernmentSection() {
           <Card className="p-8 lg:p-10 overflow-visible" data-testid="card-wipano-detail">
             <div className="text-center mb-8">
               <h3 className="text-xl lg:text-2xl font-bold text-foreground mb-2" data-testid="text-wipano-heading">
-                WIPANO &mdash; Knowledge and Technology Transfer through Patents
+                WIPANO: Knowledge and Technology Transfer through Patents
               </h3>
               <p className="text-sm text-muted-foreground max-w-2xl mx-auto">
                 Wissens- und Technologietransfer durch Patente und Normen

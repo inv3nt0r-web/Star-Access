@@ -11,7 +11,7 @@ const journeySteps = [
     images: [prototypeExploded, prototypeOpen],
     title: "Invented & Prototyped",
     location: "Pr\u00f3spera, Honduras",
-    description: "Daniel designed every component himself and hand-built the first working prototype in Pr\u00f3spera \u2014 a special economic zone in Honduras known for attracting builders and innovators from around the world.",
+    description: "Daniel designed every component himself and hand-built the first working prototype in Pr\u00f3spera, a special economic zone in Honduras known for attracting builders and innovators from around the world.",
   },
   {
     images: [prototypeDisplay, prosperaLocation],

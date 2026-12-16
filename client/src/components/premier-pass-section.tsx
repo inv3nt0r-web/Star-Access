@@ -104,7 +104,7 @@ export function PremierPassSection() {
             Premier Pass
           </h2>
           <p className="text-muted-foreground mt-5 max-w-2xl mx-auto leading-relaxed" data-testid="text-premier-subtitle">
-            Get unprecedented access to the entire JB5 journey from prototype to global launch. Free basic access during early stage &mdash; or upgrade for the full insider experience.
+            Get unprecedented access to the entire JB5 journey from prototype to global launch. Free basic access during early stage, or upgrade for the full insider experience.
           </p>
         </motion.div>
 
@@ -156,7 +156,7 @@ export function PremierPassSection() {
                   Join the Inner Circle
                 </h3>
                 <p className="text-muted-foreground leading-relaxed text-sm mb-6">
-                  Sign up for your free Premier Pass and get progress reports, market insights, and founding member status. No payment required &mdash; this is our way of rewarding early believers.
+                  Sign up for your free Premier Pass and get progress reports, market insights, and founding member status. No payment required. This is our way of rewarding early believers.
                 </p>
                 <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
                   <span className="flex items-center gap-2">
@@ -234,7 +234,7 @@ export function PremierPassSection() {
                     data-testid="button-premier-upgrade"
                   >
                     <Crown className="mr-2 h-3.5 w-3.5" />
-                    Upgrade to Insider Pass &mdash; $99
+                    Upgrade to Insider Pass for $99
                   </Button>
                 </div>
               </div>

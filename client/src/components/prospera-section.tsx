@@ -76,7 +76,7 @@ export function ProsperaSection() {
             Pr&oacute;spera, Roat&aacute;n
           </h2>
           <p className="text-muted-foreground mt-5 max-w-3xl mx-auto leading-relaxed" data-testid="text-prospera-subtitle">
-            The first working JB5 prototype was built in Pr&oacute;spera &mdash; one of the world&rsquo;s first privately governed pop-up cities, located on Roat&aacute;n Island, Honduras. A special economic zone with its own legal system, ultra-low taxes, and innovation-first regulation that attracts entrepreneurs from around the globe.
+            The first working JB5 prototype was built in Pr&oacute;spera, one of the world&rsquo;s first privately governed pop-up cities, located on Roat&aacute;n Island, Honduras. A special economic zone with its own legal system, ultra-low taxes, and innovation-first regulation that attracts entrepreneurs from around the globe.
           </p>
         </motion.div>
 
@@ -144,7 +144,7 @@ export function ProsperaSection() {
                     Pr&oacute;spera&rsquo;s innovation-first regulatory environment allowed Daniel to move from concept to working prototype without the bureaucratic delays typical of traditional jurisdictions. The zone&rsquo;s 70% faster regulatory approval and 24-hour company registration made it possible to iterate rapidly.
                   </p>
                   <p>
-                    From Pr&oacute;spera, Daniel expanded to Miami and Los Angeles to build the industry connections and manufacturing partnerships needed to bring JB5 to mass production &mdash; combining Caribbean innovation speed with German engineering precision.
+                    From Pr&oacute;spera, Daniel expanded to Miami and Los Angeles to build the industry connections and manufacturing partnerships needed to bring JB5 to mass production, combining Caribbean innovation speed with German engineering precision.
                   </p>
                 </div>
               </div>

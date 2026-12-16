@@ -88,7 +88,7 @@ export function Footer() {
                 Instagram
               </a>
               <a
-                href="https://www.tiktok.com/@staracces"
+                href="https://www.tiktok.com/@holyunion999"
                 target="_blank"
                 rel="noopener"
                 className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"

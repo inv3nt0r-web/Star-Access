@@ -54,10 +54,10 @@ export function FounderSection() {
 
                 <div className="space-y-5 text-muted-foreground leading-relaxed">
                   <p>
-                    With professional experience at Siemens Automations and AEG in industrial automation and control systems, plus two years studying mechanical engineering, Daniel brings deep technical expertise to hardware development. He co-developed control system concepts alongside Mercedes-Benz engineers before spending years as a Retail Product Zone Specialist at Apple in Berlin &mdash; running in-store launches for products like Apple Vision Pro and delivering live demos to key customers &mdash; before going all-in on Staracces.
+                    With professional experience at Siemens Automations and AEG in industrial automation and control systems, plus two years studying mechanical engineering, Daniel brings deep technical expertise to hardware development. He co-developed control system concepts alongside Mercedes-Benz engineers before spending years as a Retail Product Zone Specialist at Apple in Berlin, running in-store launches for products like Apple Vision Pro and delivering live demos to key customers, before going all-in on Staracces.
                   </p>
                   <p>
-                    Completed the Wharton School&rsquo;s entrepreneurship program under Prof. Ethan Mollick &mdash; one of the world&rsquo;s leading entrepreneurship educators and co-founder of Wharton Interactive, named among TIME&rsquo;s Most Influential People in AI (2024). The program covered bootstrapping, venture capital, equity financing, crowdfunding strategy, term sheets, and exit planning.
+                    Completed the Wharton School&rsquo;s entrepreneurship program under Prof. Ethan Mollick, one of the world&rsquo;s leading entrepreneurship educators and co-founder of Wharton Interactive, named among TIME&rsquo;s Most Influential People in AI (2024). The program covered bootstrapping, venture capital, equity financing, crowdfunding strategy, term sheets, and exit planning.
                   </p>
                   <p>
                     He invented the JB5 entirely on his own and built the first working prototype in Pr&oacute;spera, a special economic zone in Honduras. From there, he moved to Miami and Los Angeles to build the business connections needed to scale JB5 from prototype to industrial production.

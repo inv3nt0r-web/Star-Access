@@ -6,14 +6,14 @@ import { Users, Building2, Heart, TrendingUp } from "lucide-react";
 const stats = [
   { value: "$21B", label: "Legal Cannabis Market 2023", sublabel: "Grand View Research" },
   { value: "$102B", label: "Projected by 2030", sublabel: "Grand View Research" },
-  { value: "25.7%", label: "CAGR (2024\u20132030)", sublabel: "Grand View Research" },
+  { value: "25.7%", label: "CAGR (2024-2030)", sublabel: "Grand View Research" },
   { value: "219M+", label: "Global Cannabis Users", sublabel: "UNODC World Drug Report 2024" },
 ];
 
 const marketLayers = [
   { label: "TAM", title: "Total Addressable Market", value: "$102B", description: "Global legal cannabis market by 2030, growing at 25.7% CAGR from $21B in 2023. Driven by legalization in 40+ countries including Germany (April 2024).", source: "Grand View Research, Legal Marijuana Market Report 2024" },
   { label: "SAM", title: "Serviceable Market", value: "$1.1B", description: "Global rolling papers and preparation devices market, growing at 5.6% CAGR. The fastest-growing sub-segment within the $73B smoking accessories market.", source: "Cognitive Market Research, 2023; 360iResearch, 2024" },
-  { label: "SOM", title: "Initial Target Market", value: "$11\u2013$33M", description: "JB5 targets 1\u20133% penetration of the rolling preparation segment within 5 years. Zero direct competitors in fully automatic rolling devices.", source: "Staracces UG internal projection" },
+  { label: "SOM", title: "Initial Target Market", value: "$11-$33M", description: "JB5 targets 1-3% penetration of the rolling preparation segment within 5 years. Zero direct competitors in fully automatic rolling devices.", source: "Staracces UG internal projection" },
 ];
 
 const segments = [
@@ -190,7 +190,7 @@ export function MarketSection() {
             </Badge>
           </div>
           <p className="text-xs text-muted-foreground/50 max-w-3xl mx-auto leading-relaxed" data-testid="text-sources">
-            Sources: Grand View Research, "Legal Marijuana Market Size To Reach $102.2Bn By 2030" (2024). Cognitive Market Research, "Rolling Paper Market Report" (2023). 360iResearch, "Smoking Accessories Market Size & Share" (2024). UNODC, "World Drug Report" (2024). German Federal Institute for Drugs and Medical Devices (BfArM), medical patient data (2024\u20132025).
+            Sources: Grand View Research, "Legal Marijuana Market Size To Reach $102.2Bn By 2030" (2024). Cognitive Market Research, "Rolling Paper Market Report" (2023). 360iResearch, "Smoking Accessories Market Size & Share" (2024). UNODC, "World Drug Report" (2024). German Federal Institute for Drugs and Medical Devices (BfArM), medical patient data (2024-2025).
           </p>
         </motion.div>
       </div>

@@ -13,7 +13,7 @@ export default function Privacy() {
             <h2 className="text-xl font-semibold text-foreground mb-4">1. Preamble</h2>
             <div className="space-y-3 text-muted-foreground leading-relaxed">
               <p>This website follows the principle of <strong className="text-foreground">data protection without compromise</strong>. We want you to clearly understand what happens to your personal data when you visit our website.</p>
-              <p>This Privacy Policy explains how we collect and process personal data when you use our website, what rights you have under applicable data protection laws (in particular the EU General Data Protection Regulation &ndash; <strong className="text-foreground">GDPR</strong>), and how you can contact us with questions.</p>
+              <p>This Privacy Policy explains how we collect and process personal data when you use our website, what rights you have under applicable data protection laws (in particular the EU General Data Protection Regulation, <strong className="text-foreground">GDPR</strong>), and how you can contact us with questions.</p>
               <p>If anything in this Policy is unclear, please contact us at any time using the details below.</p>
             </div>
           </section>
@@ -42,7 +42,7 @@ export default function Privacy() {
             <h2 className="text-xl font-semibold text-foreground mb-4">4. Data collected when you visit our website</h2>
             <h3 className="text-lg font-semibold text-foreground mb-2">4.1 Server log files (purely informative use)</h3>
             <div className="space-y-3 text-muted-foreground leading-relaxed">
-              <p>When you visit our website for information only &ndash; i.e. you do not actively send information to us (for example via a contact form) &ndash; we only collect the data that your browser automatically transmits to our server. This is technically necessary to display the website and to ensure stability and security.</p>
+              <p>When you visit our website for information only, i.e. you do not actively send information to us (for example via a contact form), we only collect the data that your browser automatically transmits to our server. This is technically necessary to display the website and to ensure stability and security.</p>
               <p>These &ldquo;server log files&rdquo; typically include:</p>
               <ul className="list-disc pl-6 space-y-1">
                 <li>IP address of the requesting device</li>
@@ -93,20 +93,20 @@ export default function Privacy() {
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>Under applicable data protection law, in particular the GDPR, you have the following rights:</p>
               <ul className="list-disc pl-6 space-y-2">
-                <li><strong className="text-foreground">Right of access</strong> &ndash; Art. 15 GDPR</li>
-                <li><strong className="text-foreground">Right to rectification</strong> &ndash; Art. 16 GDPR</li>
-                <li><strong className="text-foreground">Right to erasure (&ldquo;right to be forgotten&rdquo;)</strong> &ndash; Art. 17 GDPR</li>
-                <li><strong className="text-foreground">Right to restriction of processing</strong> &ndash; Art. 18 GDPR</li>
-                <li><strong className="text-foreground">Right to notification</strong> &ndash; Art. 19 GDPR</li>
-                <li><strong className="text-foreground">Right to data portability</strong> &ndash; Art. 20 GDPR</li>
-                <li><strong className="text-foreground">Right to withdraw consent</strong> &ndash; Art. 7(3) GDPR</li>
-                <li><strong className="text-foreground">Right to lodge a complaint</strong> &ndash; Art. 77 GDPR</li>
+                <li><strong className="text-foreground">Right of access</strong>: Art. 15 GDPR</li>
+                <li><strong className="text-foreground">Right to rectification</strong>: Art. 16 GDPR</li>
+                <li><strong className="text-foreground">Right to erasure (&ldquo;right to be forgotten&rdquo;)</strong>: Art. 17 GDPR</li>
+                <li><strong className="text-foreground">Right to restriction of processing</strong>: Art. 18 GDPR</li>
+                <li><strong className="text-foreground">Right to notification</strong>: Art. 19 GDPR</li>
+                <li><strong className="text-foreground">Right to data portability</strong>: Art. 20 GDPR</li>
+                <li><strong className="text-foreground">Right to withdraw consent</strong>: Art. 7(3) GDPR</li>
+                <li><strong className="text-foreground">Right to lodge a complaint</strong>: Art. 77 GDPR</li>
               </ul>
             </div>
           </section>
 
           <section>
-            <h2 className="text-xl font-semibold text-foreground mb-4">8. Right to object &ndash; Art. 21 GDPR</h2>
+            <h2 className="text-xl font-semibold text-foreground mb-4">8. Right to object: Art. 21 GDPR</h2>
             <div className="space-y-3 text-muted-foreground leading-relaxed">
               <p>Where we process your personal data on the basis of <strong className="text-foreground">legitimate interests</strong> (Art. 6(1)(f) GDPR), you have the right to object at any time, on grounds relating to your particular situation, to such processing with effect for the future.</p>
               <p>If you object, we will stop processing your personal data, unless we can demonstrate compelling legitimate grounds for the processing which override your interests, rights and freedoms, or unless the processing is required for the establishment, exercise or defence of legal claims.</p>

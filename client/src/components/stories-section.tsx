@@ -14,7 +14,7 @@ const stories = [
     segment: "Pioneer",
     segmentIcon: Rocket,
     painPoint: "Tired of factory mixes she doesn't trust",
-    quote: "Sara values her freedom and never leaves things to chance. She enjoys her ritual, but she doesn't trust ready-made factory mixes. She wants to choose every ingredient herself \u2014 the blend, the filter, the paper \u2014 instead of relying on whatever comes inside a standard pack. The JB5 gives her full control without the mess.",
+    quote: "Sara values her freedom and never leaves things to chance. She enjoys her ritual, but she doesn't trust ready-made factory mixes. She wants to choose every ingredient herself: the blend, the filter, the paper, instead of relying on whatever comes inside a standard pack. The JB5 gives her full control without the mess.",
     benefit: "Full ingredient control, clean process, zero compromise on quality.",
   },
   {
@@ -24,7 +24,7 @@ const stories = [
     segment: "B2B",
     segmentIcon: Briefcase,
     painPoint: "Always on the road, no time for preparation",
-    quote: "Marco spends most of the week traveling. Airports, hotels, quick stops between meetings. He enjoys his small break, but traveling used to mean stress \u2014 loose materials, no clean surface, wasted time. With the JB5, everything stays in one discreet device: his personal mix, filters, and papers \u2014 ready in seconds, anywhere.",
+    quote: "Marco spends most of the week traveling. Airports, hotels, quick stops between meetings. He enjoys his small break, but traveling used to mean stress: loose materials, no clean surface, wasted time. With the JB5, everything stays in one discreet device: his personal mix, filters, and papers, ready in seconds, anywhere.",
     benefit: "Portability, discretion, professional convenience. One device replaces the whole process.",
   },
   {
@@ -34,8 +34,8 @@ const stories = [
     segment: "Beachhead",
     segmentIcon: Target,
     painPoint: "Physical limitations make manual preparation impossible",
-    quote: "After an accident and surgery, Ben had to relearn many everyday tasks. For a long time, he called a friend whenever he wanted to prepare his blend \u2014 because he simply couldn't manage the fine motor work on his own. Now with his JB5, he loads his materials, presses one button, and the device handles the precision work while he relaxes. Independence, restored.",
-    benefit: "Accessibility, independence, dignity. No help needed \u2014 just press a button.",
+    quote: "After an accident and surgery, Ben had to relearn many everyday tasks. For a long time, he called a friend whenever he wanted to prepare his blend, because he simply couldn't manage the fine motor work on his own. Now with his JB5, he loads his materials, presses one button, and the device handles the precision work while he relaxes. Independence, restored.",
+    benefit: "Accessibility, independence, dignity. No help needed. Just press a button.",
   },
 ];
 
