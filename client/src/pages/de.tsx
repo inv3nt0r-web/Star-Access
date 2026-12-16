@@ -8,9 +8,9 @@ import productImage from "@assets/C29A54D1-2496-4398-AC3D-1F56EB929DFB_177128618
 const STRIPE_EARLY_BIRD = "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003";
 
 const schritte = [
-  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", video: "/videos/jb5-loading.mp4" },
-  { nr: "2", titel: "Knopf drücken", text: "JB5 zerkleinert, mischt und dreht von selbst.", video: "/videos/jb5-process.mp4" },
-  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", video: "/videos/jb5-result.mp4" },
+  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load.jpg", alt: "JB5 mit geöffnetem Deckel zum Befüllen" },
+  { nr: "2", titel: "Knopf drücken", text: "JB5 zerkleinert, mischt und dreht von selbst.", bild: "/images/jb5-step-press.jpg", alt: "JB5 Display mit READY, MIX und ROLL" },
+  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", bild: "/images/jb5-step-done.jpg", alt: "JB5 Prototyp mit Lichtring" },
 ];
 
 const vorteile = [
@@ -127,7 +127,7 @@ export default function De() {
             <div className="grid md:grid-cols-3 gap-8">
               {schritte.map((s) => (
                 <div key={s.nr} className="rounded-xl overflow-hidden border border-border/50 bg-background">
-                  <video src={s.video} poster={s.video.replace(".mp4", ".jpg")} className="w-full aspect-video object-cover" autoPlay muted loop playsInline preload="metadata" />
+                  <img src={s.bild} alt={s.alt} loading="lazy" className="w-full aspect-[4/5] object-cover" />
                   <div className="p-6">
                     <p className="text-xs text-muted-foreground mb-1">Schritt {s.nr}</p>
                     <h3 className="text-xl font-semibold mb-2">{s.titel}</h3>

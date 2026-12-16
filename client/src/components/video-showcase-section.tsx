@@ -1,32 +1,32 @@
 import { motion } from "framer-motion";
-import { useState, useRef } from "react";
-import { Play, Pause, Volume2, VolumeX } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-const loadingVideo = "/videos/jb5-loading.mp4";
-const processVideo = "/videos/jb5-process.mp4";
-const resultVideo = "/videos/jb5-result.mp4";
+const loadingImage = "/images/jb5-step-load.jpg";
+const processImage = "/images/jb5-step-press.jpg";
+const resultImage = "/images/jb5-step-done.jpg";
 
 const smoothEase = [0.25, 0.1, 0.25, 1];
 
 const videos = [
   {
     id: "load",
-    src: loadingVideo,
+    src: loadingImage,
+    alt: "JB5 with the lid open, ready to be filled",
     step: "01",
     title: "Load",
     description: "Fill herbs, filters and water. Close the lid.",
   },
   {
     id: "process",
-    src: processVideo,
+    src: processImage,
+    alt: "JB5 display showing READY, MIX and ROLL",
     step: "02",
     title: "Press",
     description: "One button press. JB5 grinds, mixes and rolls automatically.",
   },
   {
     id: "result",
-    src: resultVideo,
+    src: resultImage,
+    alt: "JB5 prototype with its light ring",
     step: "03",
     title: "Done",
     description: "Your perfectly rolled product is ready in seconds.",
@@ -34,26 +34,6 @@ const videos = [
 ];
 
 function VideoCard({ video, index }: { video: typeof videos[0]; index: number }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(true);
-
-  const togglePlay = () => {
-    if (!videoRef.current) return;
-    if (isPlaying) {
-      videoRef.current.pause();
-    } else {
-      videoRef.current.play();
-    }
-    setIsPlaying(!isPlaying);
-  };
-
-  const toggleMute = () => {
-    if (!videoRef.current) return;
-    videoRef.current.muted = !isMuted;
-    setIsMuted(!isMuted);
-  };
-
   return (
     <motion.div
       initial={{ opacity: 0, y: 24 }}
@@ -63,41 +43,13 @@ function VideoCard({ video, index }: { video: typeof videos[0]; index: number })
     >
       <Card className="overflow-visible bg-card border-border/50">
         <div className="relative group overflow-hidden rounded-t-md">
-          <video
-            ref={videoRef}
+          <img
             src={video.src}
-            poster={video.src.replace(".mp4", ".jpg")}
-            muted={isMuted}
-            loop
-            playsInline
-            preload="metadata"
-            aria-label={`JB5 demo: ${video.title} - ${video.description}`}
-            className="w-full aspect-video object-cover"
-            onEnded={() => setIsPlaying(false)}
-            data-testid={`video-jb5-${video.id}`}
+            alt={video.alt}
+            loading="lazy"
+            className="w-full aspect-[4/5] object-cover"
+            data-testid={`img-jb5-${video.id}`}
           />
-          <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3 md:opacity-0 max-md:opacity-100">
-            <Button
-              size="icon"
-              variant="outline"
-              onClick={togglePlay}
-              className="bg-background/20 backdrop-blur-sm border-white/20 text-white"
-              data-testid={`button-play-${video.id}`}
-              aria-label={isPlaying ? "Pause video" : "Play video"}
-            >
-              {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
-            </Button>
-            <Button
-              size="icon"
-              variant="outline"
-              onClick={toggleMute}
-              className="bg-background/20 backdrop-blur-sm border-white/20 text-white"
-              data-testid={`button-mute-${video.id}`}
-              aria-label={isMuted ? "Unmute video" : "Mute video"}
-            >
-              {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-            </Button>
-          </div>
           <div className="absolute top-3 left-3">
             <span className="text-xs font-mono text-white/70 bg-black/50 backdrop-blur-sm px-2 py-1 rounded-md">
               STEP {video.step}
@@ -123,7 +75,7 @@ export function VideoShowcaseSection() {
       id="demo"
       className="py-24 lg:py-32 bg-background"
       data-testid="section-video-showcase"
-      aria-label="Product demonstration videos"
+      aria-label="How JB5 works in three steps"
     >
       <div className="max-w-6xl mx-auto px-6">
         <motion.div
