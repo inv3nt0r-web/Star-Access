@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
 import { Scissors, Blend, Archive, RotateCcw, Lock, Leaf } from "lucide-react";
 import howItWorksImage from "@assets/7B7B6E2B-5CD6-46D7-8101-7A977900F01C_1771285225052.png";
-import prototypeImage from "@assets/IMG_2965_1771286187104.png";
+import prototypeImage from "@assets/jb5_prototype_clean.jpg";
 
 const features = [
   { icon: Scissors, label: "Shredding" },
