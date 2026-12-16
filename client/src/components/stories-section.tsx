@@ -70,10 +70,10 @@ export function StoriesSection() {
             Who Is It For
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight mb-5" data-testid="text-stories-heading">
-            Meet the Users
+            Three Typical JB5 People
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-sm leading-relaxed" data-testid="text-stories-subtitle">
-            Real pain points, real solutions. Every customer type gets something different from JB5 &mdash; but they all get their time back.
+            Different reasons, same result: more time for the good part.
           </p>
         </motion.div>
 

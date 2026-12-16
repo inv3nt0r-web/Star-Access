@@ -14,7 +14,7 @@ const problems = [
   },
   {
     icon: HandHelping,
-    title: "Medical users need independence",
+    title: "Not everyone can roll by hand",
     description: "People with physical limitations often can't roll on their own. They depend on others for something that should be personal.",
   },
   {
@@ -57,10 +57,10 @@ export function ProblemSection() {
             The Problem
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight" data-testid="text-problem-heading">
-            A billion-dollar market with no real solution
+            Everybody rolls. Nobody automated it.
           </h2>
           <p className="text-muted-foreground mt-5 max-w-2xl mx-auto leading-relaxed" data-testid="text-problem-subtitle">
-            Millions of people roll cigarettes and herbal blends every day. The process is manual, messy, and excludes those who need it most.
+            Every day, people roll their own blends by hand. It takes time, it gets messy, and it leaves out the ones who can't do it themselves.
           </p>
         </motion.div>
 

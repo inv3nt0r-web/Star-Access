@@ -61,7 +61,7 @@ export function JourneySection() {
             The JB5 Journey
           </h2>
           <p className="text-muted-foreground mt-5 max-w-2xl mx-auto leading-relaxed" data-testid="text-journey-subtitle">
-            Built from scratch by a solo inventor. No venture capital. No big team. Just relentless engineering across three countries.
+            Built from scratch by a solo inventor. No venture capital. No big team. Just a lot of late nights in three countries.
           </p>
         </motion.div>
 

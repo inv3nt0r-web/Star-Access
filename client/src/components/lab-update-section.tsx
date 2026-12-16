@@ -21,7 +21,7 @@ const clips = [
 const status = [
   { icon: Check, label: "Working prototype", detail: "Mix, display and control running", done: true },
   { icon: Loader2, label: "Aluminum production housing", detail: "In the works for the first batch", done: false },
-  { icon: Minimize2, label: "About half the size", detail: "Reworked build for the production version", done: false },
+  { icon: Minimize2, label: "About two-thirds the size", detail: "Slimmer build for the production version", done: false },
 ];
 
 export function LabUpdateSection() {

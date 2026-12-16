@@ -10,7 +10,7 @@ export default function Contact() {
       <main className="max-w-4xl mx-auto px-6 lg:px-8 pt-28 pb-20" data-testid="page-contact">
         <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">Contact</h1>
         <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-          Be the first to know when JB5 goes live. Join the early access list to get behind-the-scenes updates and limited early bird spots.
+          Be the first to know when JB5 drops. Get on the list for behind-the-scenes updates and first-batch spots.
         </p>
 
         <div className="grid md:grid-cols-2 gap-8">

@@ -38,7 +38,7 @@ export function SolutionSection() {
             The First Fully Automatic Rolling Machine
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-solution-subtitle">
-            JB5 handles everything: shredding, mixing, storing, rolling and closing. You choose the ingredients and the mix. One button, and your product is ready in seconds.
+            JB5 handles everything: shredding, mixing, storing, rolling and closing. You pick the blend and the ratio. One button, and it's rolled in seconds.
           </p>
         </motion.div>
 
@@ -80,10 +80,10 @@ export function SolutionSection() {
 
             <div className="space-y-12">
               {[
-                { step: "1", title: "Fill with herbs or tobacco", description: "Open the top compartment and add your preferred blend. JB5 shreds and mixes to your desired consistency." },
+                { step: "1", title: "Add your blend", description: "Open the glass lid and add your flower, herbs or tobacco. JB5 shreds and mixes to your desired consistency." },
                 { step: "2", title: "Load filters and papers", description: "Insert your filters and rolling papers into the built-in magazine. Holds up to 32 sheets and 6 filters." },
                 { step: "3", title: "Push the button", description: "One press is all it takes. JB5's precision mechanism doses, rolls and seals automatically." },
-                { step: "4", title: "Take out to enjoy", description: "Your perfectly rolled product slides out ready to use. Consistent quality, every single time." },
+                { step: "4", title: "Grab it and pass it on", description: "A tight, even roll slides out the front. Same quality, every single time." },
               ].map((item) => (
                 <motion.div
                   key={item.step}

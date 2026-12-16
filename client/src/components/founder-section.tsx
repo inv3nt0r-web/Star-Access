@@ -22,7 +22,7 @@ export function FounderSection() {
             The Founder
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground tracking-tight" data-testid="text-founder-heading">
-            Built by an Engineer, for Real People
+            From a Berlin Workbench to LA Tables
           </h2>
         </motion.div>
 
