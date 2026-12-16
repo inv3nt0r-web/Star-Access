@@ -8,9 +8,9 @@ import productImage from "@assets/C29A54D1-2496-4398-AC3D-1F56EB929DFB_177128618
 const STRIPE_EARLY_BIRD = "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003";
 
 const schritte = [
-  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load.jpg", alt: "JB5 mit geöffnetem Deckel zum Befüllen" },
-  { nr: "2", titel: "Knopf drücken", text: "JB5 zerkleinert, mischt und dreht von selbst.", bild: "/images/jb5-step-press.jpg", alt: "JB5 Display mit READY, MIX und ROLL" },
-  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", bild: "/images/jb5-step-done.jpg", alt: "JB5 Prototyp mit Lichtring" },
+  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load.jpg", alt: "JB5 mit geöffnetem Glasdeckel beim Befüllen" },
+  { nr: "2", titel: "Knopf drücken", text: "JB5 zerkleinert, mischt und dreht von selbst.", bild: "/images/jb5-step-press.jpg", alt: "Finger drückt ROLL auf dem JB5-Display" },
+  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", bild: "/images/jb5-step-done.jpg", alt: "JB5 mit fertig gedrehtem Ergebnis davor" },
 ];
 
 const vorteile = [

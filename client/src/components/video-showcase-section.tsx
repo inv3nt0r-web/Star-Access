@@ -10,7 +10,7 @@ const videos = [
   {
     id: "load",
     src: loadingImage,
-    alt: "JB5 with the lid open, ready to be filled",
+    alt: "JB5 with the glass lid open while herbs are added",
     step: "01",
     title: "Load",
     description: "Fill herbs, filters and water. Close the lid.",
@@ -18,7 +18,7 @@ const videos = [
   {
     id: "process",
     src: processImage,
-    alt: "JB5 display showing READY, MIX and ROLL",
+    alt: "A finger pressing ROLL on the JB5 display",
     step: "02",
     title: "Press",
     description: "One button press. JB5 grinds, mixes and rolls automatically.",
@@ -26,7 +26,7 @@ const videos = [
   {
     id: "result",
     src: resultImage,
-    alt: "JB5 prototype with its light ring",
+    alt: "JB5 with a finished slim roll in front",
     step: "03",
     title: "Done",
     description: "Your perfectly rolled product is ready in seconds.",
