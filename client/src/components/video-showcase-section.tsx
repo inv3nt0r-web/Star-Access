@@ -101,6 +101,9 @@ export function VideoShowcaseSection() {
             <VideoCard key={video.id} video={video} index={index} />
           ))}
         </div>
+        <p className="mt-8 text-center text-xs text-muted-foreground" data-testid="text-steps-image-note">
+          Product visuals based on our prototype, digitally staged. Production design may differ.
+        </p>
       </div>
     </section>
   );

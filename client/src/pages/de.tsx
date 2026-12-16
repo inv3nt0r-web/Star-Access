@@ -114,8 +114,9 @@ export default function De() {
                 </Button>
               </div>
             </div>
-            <div className="flex justify-center">
+            <div className="flex flex-col items-center">
               <img src={productImage} alt="JB5 mit normalem Zubehör: Slim Papers, Aktivkohlefilter, Kräuter" className="max-h-[480px] w-auto object-contain rounded-2xl shadow-2xl" />
+              <p className="mt-3 text-center text-[11px] text-white/50">Produktbild auf Basis unseres Prototyps, digital inszeniert. Das Seriendesign kann abweichen.</p>
             </div>
           </div>
         </section>
@@ -136,6 +137,7 @@ export default function De() {
                 </div>
               ))}
             </div>
+            <p className="mt-8 text-center text-xs text-muted-foreground">Produktbilder auf Basis unseres Prototyps, digital inszeniert. Das Seriendesign kann abweichen.</p>
           </div>
         </section>
 

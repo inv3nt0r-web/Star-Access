@@ -82,6 +82,9 @@ export function HeroSection() {
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                 data-testid="img-hero-product"
               />
+              <p className="mt-3 text-center text-[11px] text-white/50" data-testid="text-hero-image-note">
+                Product visual based on our prototype, digitally staged. Production design may differ.
+              </p>
             </div>
           </motion.div>
         </div>
