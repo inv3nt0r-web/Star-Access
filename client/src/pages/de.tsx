@@ -127,7 +127,7 @@ export default function De() {
             <div className="grid md:grid-cols-3 gap-8">
               {schritte.map((s) => (
                 <div key={s.nr} className="rounded-xl overflow-hidden border border-border/50 bg-background">
-                  <video src={s.video} className="w-full aspect-video object-cover" autoPlay muted loop playsInline preload="metadata" />
+                  <video src={s.video} poster={s.video.replace(".mp4", ".jpg")} className="w-full aspect-video object-cover" autoPlay muted loop playsInline preload="metadata" />
                   <div className="p-6">
                     <p className="text-xs text-muted-foreground mb-1">Schritt {s.nr}</p>
                     <h3 className="text-xl font-semibold mb-2">{s.titel}</h3>

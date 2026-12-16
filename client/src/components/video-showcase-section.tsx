@@ -66,6 +66,7 @@ function VideoCard({ video, index }: { video: typeof videos[0]; index: number })
           <video
             ref={videoRef}
             src={video.src}
+            poster={video.src.replace(".mp4", ".jpg")}
             muted={isMuted}
             loop
             playsInline
