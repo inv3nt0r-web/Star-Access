@@ -102,7 +102,7 @@ export function VideoShowcaseSection() {
           ))}
         </div>
         <p className="mt-8 text-center text-xs text-muted-foreground" data-testid="text-steps-image-note">
-          Product visuals based on our prototype, digitally staged. Production design may differ.
+          Product visuals based on our real prototype. Production design may differ.
         </p>
       </div>
     </section>
