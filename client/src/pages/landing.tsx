@@ -7,6 +7,7 @@ import { VideoShowcaseSection } from "@/components/video-showcase-section";
 import { BenefitsSection } from "@/components/benefits-section";
 import { FounderSection } from "@/components/founder-section";
 import { PricingSection } from "@/components/pricing-section";
+import { LifestyleSection } from "@/components/lifestyle-section";
 import { Footer } from "@/components/footer";
 
 export default function Landing() {
@@ -31,6 +32,12 @@ export default function Landing() {
         <HeroSection />
         <VideoShowcaseSection />
         <BenefitsSection />
+        <LifestyleSection
+          title="Made for the moment."
+          text="JB5 does the work. You stay in the conversation."
+          alt="JB5 on a terrace table in Los Angeles at golden hour, friends talking in the background"
+          note="Product visual based on our real prototype. Production design may differ."
+        />
         <PricingSection />
         <section id="more" className="py-20 bg-background" data-testid="section-more">
           <div className="max-w-6xl mx-auto px-6">

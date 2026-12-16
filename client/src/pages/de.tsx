@@ -1,3 +1,4 @@
+import { LifestyleSection } from "@/components/lifestyle-section";
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
@@ -152,6 +153,13 @@ export default function De() {
             ))}
           </div>
         </section>
+
+        <LifestyleSection
+          title="Gemacht für den Moment."
+          text="JB5 macht die Arbeit. Du bleibst im Gespräch."
+          alt="JB5 auf einem Terrassentisch in Los Angeles zur goldenen Stunde, Freunde im Gespräch"
+          note="Produktbild auf Basis unseres echten Prototyps. Das Seriendesign kann abweichen."
+        />
 
         {/* Vorbestellen */}
         <section id="vorbestellen" className="py-24 bg-card">
