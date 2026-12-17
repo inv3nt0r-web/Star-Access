@@ -230,7 +230,7 @@ export function PremierPassSection() {
                     variant="outline"
                     size="sm"
                     className="w-full"
-                    onClick={() => window.open("https://buy.stripe.com/4gM7sMa0wcKng5ld8p00004", "_blank", "noopener,noreferrer")}
+                    onClick={() => window.open("https://checkout.revolut.com/pay/ecfc2d77-d991-4e80-9b35-b3182c078603", "_blank", "noopener,noreferrer")}
                     data-testid="button-premier-upgrade"
                   >
                     <Crown className="mr-2 h-3.5 w-3.5" />

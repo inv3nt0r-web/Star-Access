@@ -6,7 +6,7 @@ import { ChevronDown, Check } from "lucide-react";
 const heroBackground = "/images/hero-la.jpg";
 const productImage = "/images/jb5-hero.jpg";
 
-const STRIPE_EARLY_BIRD = "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003";
+const VORBESTELLEN_LINK = "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960";
 
 const schritte = [
   { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load.jpg", alt: "JB5 mit geöffnetem Glasdeckel beim Befüllen" },
@@ -57,7 +57,7 @@ function useSeoDe() {
     const prevDesc = desc?.getAttribute("content") ?? "";
     desc?.setAttribute(
       "content",
-      "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 149 $.",
+      "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 149 €.",
     );
     const canon = document.querySelector('link[rel="canonical"]');
     const prevCanon = canon?.getAttribute("href") ?? "";
@@ -166,7 +166,7 @@ export default function De() {
         <section id="vorbestellen" className="py-24 bg-card">
           <div className="max-w-xl mx-auto px-6 text-center">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Early Bird</p>
-            <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">149 $</h2>
+            <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">149 €</h2>
             <p className="text-muted-foreground mb-8">Sicher dir dein JB5 aus der ersten Serie zum Vorbestellpreis.</p>
             <ul className="text-left inline-block space-y-2 mb-10">
               {["JB5 aus der ersten Serie", "Bevorzugter Versand", "1 Jahr Garantie", "Updates bis zur Auslieferung"].map((p) => (
@@ -175,7 +175,7 @@ export default function De() {
             </ul>
             <div>
               <Button size="lg" asChild>
-                <a href={STRIPE_EARLY_BIRD} target="_blank" rel="noopener noreferrer">Jetzt vorbestellen</a>
+                <a href={VORBESTELLEN_LINK} target="_blank" rel="noopener noreferrer">Jetzt vorbestellen</a>
               </Button>
             </div>
             <p className="text-xs text-muted-foreground mt-4">Begrenzte Stückzahl zum Early-Bird-Preis. Nur ab 18.</p>

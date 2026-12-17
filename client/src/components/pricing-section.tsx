@@ -27,7 +27,7 @@ const tiers = [
       "Lifetime customer support",
     ],
     note: "Limited early bird pricing",
-    url: "https://buy.stripe.com/4gM3cw5Kg8u75qH5FX00003",
+    url: "https://checkout.revolut.com/pay/95b6d37d-97c4-4ffb-8332-063ed8badf2b",
     buttonText: "Get on the First Batch",
   },
   {
@@ -49,7 +49,7 @@ const tiers = [
       "Affiliate/Reseller program eligibility",
     ],
     note: "Limited to 100 bundles",
-    url: "https://buy.stripe.com/4gMbJ20pWh0D06ngkB00005",
+    url: "mailto:info@staracces.com?subject=Founder%27s%20Bundle",
     buttonText: "Get the Bundle",
   },
   {
@@ -70,7 +70,7 @@ const tiers = [
       "Affiliate/Reseller program eligibility",
     ],
     note: "Device not included (purchase separately at $149)",
-    url: "https://buy.stripe.com/4gM7sMa0wcKng5ld8p00004",
+    url: "https://checkout.revolut.com/pay/ecfc2d77-d991-4e80-9b35-b3182c078603",
     buttonText: "Get Insider Access",
   },
 ];
@@ -94,7 +94,7 @@ const premiumTiers = [
       "Custom branded Limited Edition option (100+ units)",
       "Lifetime affiliate/reseller with premium terms",
     ],
-    url: "https://buy.stripe.com/3cI8wQdcIbGj8CT7O500006",
+    url: "mailto:info@staracces.com?subject=VIP%20Innovator%20Pass",
     buttonText: "Become a VIP",
   },
   {
@@ -115,7 +115,7 @@ const premiumTiers = [
       "Invitation to ALL major events worldwide",
       "Input on product roadmap & features",
     ],
-    url: "https://buy.stripe.com/eVqbJ28Ws39Ng5l1pH00007",
+    url: "mailto:info@staracces.com?subject=Co-Creator%20Circle",
     buttonText: "Join the Circle",
   },
 ];
