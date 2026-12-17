@@ -209,7 +209,7 @@ export function PricingSection() {
                 )}
 
                 <Button
-                  className="w-full"
+                  className="w-full h-auto min-h-9 py-2 whitespace-normal text-center leading-snug"
                   variant={tier.featured ? "default" : "outline"}
                   onClick={() => window.open(tier.url, "_blank", "noopener,noreferrer")}
                   data-testid={`button-buy-${tier.name.toLowerCase().replace(/\s+/g, "-")}`}
@@ -267,7 +267,7 @@ export function PricingSection() {
 
                 <Button
                   variant="outline"
-                  className="w-full"
+                  className="w-full h-auto min-h-9 py-2 whitespace-normal text-center leading-snug"
                   onClick={() => window.open(tier.url, "_blank", "noopener,noreferrer")}
                   data-testid={`button-buy-${tier.name.toLowerCase().replace(/\s+/g, "-")}`}
                 >
