@@ -49,7 +49,7 @@ const tiers = [
       "Affiliate/Reseller program eligibility",
     ],
     note: "Limited to 100 bundles",
-    url: "mailto:info@staracces.com?subject=Founder%27s%20Bundle",
+    url: "https://checkout.revolut.com/pay/6dc97f1e-4743-4f90-9d25-ddeefb898d6b",
     buttonText: "Get the Bundle",
   },
   {
