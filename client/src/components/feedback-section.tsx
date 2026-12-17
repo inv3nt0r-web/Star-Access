@@ -1,3 +1,4 @@
+import { money } from "@/lib/currency";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -175,7 +176,7 @@ export function FeedbackSection() {
               </div>
               <div>
                 <p className="text-2xl font-bold text-foreground">2nd</p>
-                <p className="text-xs text-muted-foreground mt-2 leading-relaxed">$50 off your pre-order</p>
+                <p className="text-xs text-muted-foreground mt-2 leading-relaxed">{money(50)} off your pre-order</p>
               </div>
               <div>
                 <p className="text-2xl font-bold text-foreground">3rd</p>

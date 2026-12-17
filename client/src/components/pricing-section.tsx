@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
+import { money, moneyText, PAY_LINKS } from "@/lib/currency";
 import { Check, ExternalLink, Crown, Zap, Star, Briefcase, Gem, Store } from "lucide-react";
 
 const timeline = [
@@ -27,7 +28,7 @@ const tiers = [
       "Lifetime customer support",
     ],
     note: "Limited early bird pricing",
-    url: "https://checkout.revolut.com/pay/95b6d37d-97c4-4ffb-8332-063ed8badf2b",
+    url: PAY_LINKS.earlyBird,
     buttonText: "Get on the First Batch",
   },
   {
@@ -49,7 +50,7 @@ const tiers = [
       "Affiliate/Reseller program eligibility",
     ],
     note: "Limited to 100 bundles",
-    url: "https://checkout.revolut.com/pay/6dc97f1e-4743-4f90-9d25-ddeefb898d6b",
+    url: PAY_LINKS.bundle,
     buttonText: "Get the Bundle",
   },
   {
@@ -70,7 +71,7 @@ const tiers = [
       "Affiliate/Reseller program eligibility",
     ],
     note: "Device not included (purchase separately at $149)",
-    url: "https://checkout.revolut.com/pay/ecfc2d77-d991-4e80-9b35-b3182c078603",
+    url: PAY_LINKS.insider,
     buttonText: "Get Insider Access",
   },
 ];
@@ -190,7 +191,7 @@ export function PricingSection() {
 
                 <div className="mb-6">
                   <span className="text-4xl font-bold text-foreground tracking-tight" data-testid={`text-price-${index}`}>
-                    ${tier.price}
+                    {money(tier.price)}
                   </span>
                 </div>
 
@@ -198,13 +199,13 @@ export function PricingSection() {
                   {tier.perks.map((perk) => (
                     <div key={perk} className="flex items-start gap-3">
                       <Check className="h-4 w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
-                      <span className="text-xs text-muted-foreground">{perk}</span>
+                      <span className="text-xs text-muted-foreground">{moneyText(perk)}</span>
                     </div>
                   ))}
                 </div>
 
                 {tier.note && (
-                  <p className="text-xs text-muted-foreground/60 mb-4">{tier.note}</p>
+                  <p className="text-xs text-muted-foreground/60 mb-4">{moneyText(tier.note)}</p>
                 )}
 
                 <Button
@@ -251,7 +252,7 @@ export function PricingSection() {
 
                 <div className="mb-6">
                   <span className="text-4xl font-bold text-foreground tracking-tight" data-testid={`text-premium-price-${index}`}>
-                    ${tier.price}
+                    {money(tier.price)}
                   </span>
                 </div>
 
@@ -259,7 +260,7 @@ export function PricingSection() {
                   {tier.perks.map((perk) => (
                     <div key={perk} className="flex items-start gap-3">
                       <Check className="h-4 w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
-                      <span className="text-xs text-muted-foreground">{perk}</span>
+                      <span className="text-xs text-muted-foreground">{moneyText(perk)}</span>
                     </div>
                   ))}
                 </div>
