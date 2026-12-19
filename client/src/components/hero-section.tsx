@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 import { motion } from "framer-motion";
 const heroBackground = "/images/hero-la.jpg";
-const productImage = "/images/jb5-hero.jpg";
+const productImage = "/images/jb5-hero-v3.jpg";
 
 export function HeroSection() {
   const scrollTo = (id: string) => {

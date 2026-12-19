@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
 import { ChevronDown, Check } from "lucide-react";
 const heroBackground = "/images/hero-la.jpg";
-const productImage = "/images/jb5-hero.jpg";
+const productImage = "/images/jb5-hero-v3.jpg";
 
 const VORBESTELLEN_LINK = "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960";
 
