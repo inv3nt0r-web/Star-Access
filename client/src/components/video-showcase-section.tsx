@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Card } from "@/components/ui/card";
-const loadingImage = "/images/jb5-step-load.jpg";
+const loadingImage = "/images/jb5-step-load-v2.jpg";
 const processImage = "/images/jb5-step-press.jpg";
 const resultImage = "/images/jb5-step-done.jpg";
 
