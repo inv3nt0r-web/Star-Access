@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
 import { Scissors, Blend, Archive, RotateCcw, Lock, Leaf } from "lucide-react";
-import howItWorksImage from "@assets/7B7B6E2B-5CD6-46D7-8101-7A977900F01C_1771285225052.png";
+const howItWorksImage = "/images/jb5-studio.jpg";
 import prototypeImage from "@assets/jb5_prototype_clean.jpg";
 
 const features = [
@@ -72,7 +72,7 @@ export function SolutionSection() {
             <div className="flex justify-center">
               <img
                 src={howItWorksImage}
-                alt="How JB5 works - 4 simple steps"
+                alt="JB5 with glass lid, display on the front and built-in magazine on the side"
                 className="w-full max-w-sm rounded-md"
                 data-testid="img-how-it-works"
               />
