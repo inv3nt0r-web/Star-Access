@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { Card } from "@/components/ui/card";
-const loadingImage = "/images/jb5-step-load-v2.jpg";
+const loadingImage = "/images/jb5-step-load-v3.jpg";
 const processImage = "/images/jb5-step-press.jpg";
-const resultImage = "/images/jb5-step-done.jpg";
+const resultImage = "/images/jb5-step-done-v2.jpg";
 
 const smoothEase = [0.25, 0.1, 0.25, 1];
 

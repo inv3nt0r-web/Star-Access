@@ -9,9 +9,9 @@ const productImage = "/images/jb5-hero.jpg";
 const VORBESTELLEN_LINK = "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960";
 
 const schritte = [
-  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load-v2.jpg", alt: "JB5 mit geöffnetem Glasdeckel beim Befüllen" },
+  { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load-v3.jpg", alt: "JB5 mit geöffnetem Glasdeckel beim Befüllen" },
   { nr: "2", titel: "Knopf drücken", text: "JB5 zerkleinert, mischt und dreht von selbst.", bild: "/images/jb5-step-press.jpg", alt: "Finger drückt ROLL auf dem JB5-Display" },
-  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", bild: "/images/jb5-step-done.jpg", alt: "JB5 mit fertig gedrehtem Ergebnis davor" },
+  { nr: "3", titel: "Fertig", text: "Nach wenigen Sekunden liegt alles fertig gedreht bereit.", bild: "/images/jb5-step-done-v2.jpg", alt: "JB5 mit fertig gedrehtem Ergebnis davor" },
 ];
 
 const vorteile = [
