@@ -83,7 +83,7 @@ export function HeroSection() {
                 data-testid="img-hero-product"
               />
               <p className="mt-3 text-center text-[11px] text-white/50" data-testid="text-hero-image-note">
-                Product visual based on our real prototype. Production design may differ.
+                This is our prototype. The final design may still change before delivery.
               </p>
             </div>
           </motion.div>

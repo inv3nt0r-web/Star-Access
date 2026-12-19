@@ -117,7 +117,7 @@ export default function De() {
             </div>
             <div className="flex flex-col items-center">
               <img src={productImage} alt="JB5 vollautomatische Drehmaschine mit goldenem Lichtring" className="max-h-[480px] w-auto object-contain rounded-2xl shadow-2xl" />
-              <p className="mt-3 text-center text-[11px] text-white/50">Produktbild auf Basis unseres echten Prototyps. Das Seriendesign kann abweichen.</p>
+              <p className="mt-3 text-center text-[11px] text-white/50">Das ist unser Prototyp. Bis zur Auslieferung kann sich das Design noch ändern.</p>
             </div>
           </div>
         </section>
