@@ -25,7 +25,7 @@ export function PrototypeGallery({ label, heading, note, id }: Props) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5 }}
-            className="w-full h-full max-h-[640px] object-cover rounded-2xl border border-border bg-black"
+            className="w-full h-full lg:max-h-none object-cover rounded-2xl border border-border bg-black"
           />
         <div className="grid grid-cols-2 gap-4">
           {prototypePhotos.map((p, i) => (
@@ -38,7 +38,7 @@ export function PrototypeGallery({ label, heading, note, id }: Props) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className={`w-full object-cover rounded-2xl border border-border bg-[#e9e9e9] ${i === 2 ? "col-span-2 aspect-[2/1]" : "aspect-square"}`}
+              className={`w-full object-cover rounded-2xl border border-border bg-[#e9e9e9] ${i === 2 ? "col-span-2 aspect-[3/2]" : "aspect-square"}`}
             />
           ))}
         </div>
