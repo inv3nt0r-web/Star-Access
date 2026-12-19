@@ -123,7 +123,7 @@ export default function De() {
           </div>
         </section>
 
-        <PrototypeGallery label="Echt" heading="Es existiert. Und es läuft." note="Funktionierender Prototyp, die Serienfertigung wird gerade vorbereitet. Das Seriendesign kann noch abweichen." />
+        <PrototypeGallery label="Echt" heading="Es ist echt. Kein Rendering." note="Echter Prototyp, gerade in der Endmontage. Das Seriendesign kann noch abweichen." />
 
         <div className="la-warm">
         {/* So geht's */}

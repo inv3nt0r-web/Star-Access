@@ -31,7 +31,7 @@ export default function Landing() {
       <Header />
       <main id="main-content" role="main">
         <HeroSection />
-        <PrototypeGallery id="real" label="The real thing" heading="It exists. And it runs." note="Working prototype, currently in production preparation. Production design may differ." />
+        <PrototypeGallery id="real" label="The real thing" heading="It's real. Not a render." note="Real prototype, final assembly in progress. Production design may differ." />
         <div className="la-warm">
         <VideoShowcaseSection />
         <BenefitsSection />
