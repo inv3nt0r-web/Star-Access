@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 
 export const prototypePhotos = [
+  { src: "/images/jb5-step-press.jpg", alt: "Finger pressing ROLL on the JB5 display" },
   { src: "/images/jb5-real-34-top.jpg", alt: "JB5 prototype from above at an angle, round glass funnel in the lid" },
   { src: "/images/jb5-real-top.jpg", alt: "JB5 prototype lid seen from the top with glass funnel and star pattern" },
   { src: "/images/jb5-real-34-side.jpg", alt: "JB5 prototype three-quarter view with light ring and star-pattern side panel" },
@@ -38,7 +39,7 @@ export function PrototypeGallery({ label, heading, note, id }: Props) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className={`w-full object-cover rounded-2xl border border-border bg-[#e9e9e9] ${i === 2 ? "col-span-2 aspect-[3/2]" : "aspect-square"}`}
+              className={`w-full object-cover rounded-2xl border border-border bg-[#e9e9e9] aspect-square`}
             />
           ))}
         </div>

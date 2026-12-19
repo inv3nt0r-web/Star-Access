@@ -74,7 +74,7 @@ export function LabUpdateSection() {
           ))}
         </div>
 
-        <div className="mt-12 grid grid-cols-3 gap-4 max-w-4xl mx-auto" data-testid="grid-lab-photos">
+        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto" data-testid="grid-lab-photos">
           {prototypePhotos.map((p) => (
             <img key={p.src} src={p.src} alt={p.alt} loading="lazy" className="w-full aspect-square object-cover rounded-xl border border-border" />
           ))}
