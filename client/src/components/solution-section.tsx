@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
 import { Scissors, Blend, Archive, RotateCcw, Lock, Leaf } from "lucide-react";
-const howItWorksImage = "/images/jb5-studio.jpg";
+const howItWorksImage = "/images/jb5-studio-v3.jpg";
 import prototypeImage from "@assets/jb5_prototype_clean.jpg";
 
 const features = [
