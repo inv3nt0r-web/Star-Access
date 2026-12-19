@@ -145,6 +145,10 @@ export function PricingSection() {
           <p className="text-muted-foreground mt-4 max-w-xl mx-auto text-sm" data-testid="text-pricing-subtitle">
             First batch, limited units. Grab a JB5, or come along for the whole ride.
           </p>
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium text-foreground" data-testid="text-batch-status">
+            <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />
+            Limited first batch · pre-orders open
+          </p>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-12">

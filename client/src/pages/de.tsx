@@ -2,6 +2,7 @@ import { LifestyleSection } from "@/components/lifestyle-section";
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
+import { PrototypeGallery } from "@/components/prototype-gallery";
 import { ChevronDown, Check } from "lucide-react";
 const heroBackground = "/images/hero-la.jpg";
 const productImage = "/images/jb5-hero.jpg";
@@ -122,6 +123,8 @@ export default function De() {
           </div>
         </section>
 
+        <PrototypeGallery label="Echt" heading="Es existiert. Und es läuft." note="Funktionierender Prototyp, die Serienfertigung wird gerade vorbereitet. Das Seriendesign kann noch abweichen." />
+
         <div className="la-warm">
         {/* So geht's */}
         <section id="so-gehts" className="py-24 bg-card">
@@ -139,7 +142,7 @@ export default function De() {
                 </div>
               ))}
             </div>
-            <p className="mt-8 text-center text-xs text-muted-foreground">Produktbilder auf Basis unseres echten Prototyps. Das Seriendesign kann abweichen.</p>
+            <p className="mt-8 text-center text-xs text-muted-foreground">Das ist unser Prototyp. Bis zur Auslieferung kann sich das Design noch ändern.</p>
           </div>
         </section>
 
@@ -159,7 +162,7 @@ export default function De() {
           title="Gemacht für den Moment."
           text="JB5 macht die Arbeit. Du bleibst im Gespräch."
           alt="JB5 auf einem Terrassentisch in Los Angeles zur goldenen Stunde, Freunde im Gespräch"
-          note="Produktbild auf Basis unseres echten Prototyps. Das Seriendesign kann abweichen."
+          note="Das ist unser Prototyp. Bis zur Auslieferung kann sich das Design noch ändern."
         />
 
         {/* Vorbestellen */}
@@ -167,7 +170,8 @@ export default function De() {
           <div className="max-w-xl mx-auto px-6 text-center">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Early Bird</p>
             <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">149 €</h2>
-            <p className="text-muted-foreground mb-8">Sicher dir dein JB5 aus der ersten Serie zum Vorbestellpreis.</p>
+            <p className="text-muted-foreground mb-4">Sicher dir dein JB5 aus der ersten Serie zum Vorbestellpreis.</p>
+            <p className="mb-8 inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium"><span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />Erste Serie limitiert · Vorbestellung offen</p>
             <ul className="text-left inline-block space-y-2 mb-10">
               {["JB5 aus der ersten Serie", "Bevorzugter Versand", "1 Jahr Garantie", "Updates bis zur Auslieferung"].map((p) => (
                 <li key={p} className="flex items-center gap-2"><Check className="h-4 w-4 text-primary" />{p}</li>

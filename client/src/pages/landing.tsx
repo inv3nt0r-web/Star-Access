@@ -9,6 +9,7 @@ import { FounderSection } from "@/components/founder-section";
 import { PricingSection } from "@/components/pricing-section";
 import { LifestyleSection } from "@/components/lifestyle-section";
 import { Footer } from "@/components/footer";
+import { PrototypeGallery } from "@/components/prototype-gallery";
 
 export default function Landing() {
   useEffect(() => {
@@ -30,6 +31,7 @@ export default function Landing() {
       <Header />
       <main id="main-content" role="main">
         <HeroSection />
+        <PrototypeGallery id="real" label="The real thing" heading="It exists. And it runs." note="Working prototype, currently in production preparation. Production design may differ." />
         <div className="la-warm">
         <VideoShowcaseSection />
         <BenefitsSection />

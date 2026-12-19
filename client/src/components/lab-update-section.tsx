@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Check, Loader2, Minimize2 } from "lucide-react";
+import { prototypePhotos } from "@/components/prototype-gallery";
 
 const clips = [
   {
@@ -72,6 +73,13 @@ export function LabUpdateSection() {
             </motion.figure>
           ))}
         </div>
+
+        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto" data-testid="grid-lab-photos">
+          {prototypePhotos.map((p) => (
+            <img key={p.src} src={p.src} alt={p.alt} loading="lazy" className="w-full aspect-square object-cover rounded-xl border border-border" />
+          ))}
+        </div>
+        <p className="mt-4 text-center text-xs text-muted-foreground">Working prototype, currently in production preparation. Production design may differ.</p>
 
         <motion.ul
           initial={{ opacity: 0, y: 20 }}
