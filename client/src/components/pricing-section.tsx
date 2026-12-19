@@ -6,7 +6,7 @@ import { money, moneyText, PAY_LINKS } from "@/lib/currency";
 import { Check, ExternalLink, Crown, Zap, Star, Briefcase, Gem, Store } from "lucide-react";
 
 const timeline = [
-  { quarter: "Done", label: "Working Prototype", active: true },
+  { quarter: "Now", label: "Real Prototype, Final Assembly", active: true },
   { quarter: "Now", label: "Early Bird Pre-Orders Open", active: true },
   { quarter: "Next", label: "First Batch & Safety Certification", active: false },
   { quarter: "Then", label: "First Drop: LA. Then Everywhere.", active: false },
