@@ -17,7 +17,7 @@ export function PrototypeGallery({ label, heading, note, id }: Props) {
           <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground font-medium mb-4">{label}</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground tracking-tight">{heading}</h2>
         </div>
-        <div className="grid lg:grid-cols-2 gap-4 items-stretch">
+        <div className="grid lg:grid-cols-2 gap-4 items-start">
           <motion.img
             src="/images/jb5-side-dark.jpg"
             alt="JB5 side panel with star pattern, golden light ring and glass funnel on a dark background"
@@ -26,7 +26,7 @@ export function PrototypeGallery({ label, heading, note, id }: Props) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5 }}
-            className="w-full h-full lg:max-h-none object-cover rounded-2xl border border-border bg-black"
+            className="w-full aspect-square object-cover rounded-2xl border border-border bg-black"
           />
         <div className="grid grid-cols-2 gap-4">
           {prototypePhotos.map((p, i) => (
