@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
-import { money, moneyText, PAY_LINKS } from "@/lib/currency";
+import { money, moneyText, PAY_LINKS, toGo } from "@/lib/currency";
 import { Check, ExternalLink, Crown, Zap, Star, Briefcase, Gem, Store } from "lucide-react";
 
 const timeline = [
@@ -215,7 +215,7 @@ export function PricingSection() {
                 <Button
                   className="w-full h-auto min-h-9 py-2 whitespace-normal text-center leading-snug"
                   variant={tier.featured ? "default" : "outline"}
-                  onClick={() => window.open(tier.url, "_blank", "noopener,noreferrer")}
+                  onClick={() => window.open(toGo(tier.url), "_blank", "noopener,noreferrer")}
                   data-testid={`button-buy-${tier.name.toLowerCase().replace(/\s+/g, "-")}`}
                 >
                   {tier.buttonText}
@@ -272,7 +272,7 @@ export function PricingSection() {
                 <Button
                   variant="outline"
                   className="w-full h-auto min-h-9 py-2 whitespace-normal text-center leading-snug"
-                  onClick={() => window.open(tier.url, "_blank", "noopener,noreferrer")}
+                  onClick={() => window.open(toGo(tier.url), "_blank", "noopener,noreferrer")}
                   data-testid={`button-buy-${tier.name.toLowerCase().replace(/\s+/g, "-")}`}
                 >
                   {tier.buttonText}

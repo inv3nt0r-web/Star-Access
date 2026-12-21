@@ -1,0 +1,18 @@
+import { useEffect } from "react";
+import { useParams } from "wouter";
+import { PAY_LINKS } from "@/lib/currency";
+
+export default function Go() {
+  const { key } = useParams<{ key: string }>();
+  const links: Record<string, string> = { ...PAY_LINKS, earlyBirdDe: "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960" };
+  const target = links[key ?? ""];
+  useEffect(() => {
+    const t = setTimeout(() => window.location.replace(target ?? "/"), 900);
+    return () => clearTimeout(t);
+  }, [target]);
+  return (
+    <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: "#0c0c0e", color: "#e9b63c", fontFamily: "system-ui, sans-serif" }}>
+      <p>Taking you to secure checkout…</p>
+    </div>
+  );
+}

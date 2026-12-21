@@ -35,3 +35,10 @@ export const PAY_LINKS = {
     ? "https://checkout.revolut.com/pay/b3be56aa-5d3f-4fe5-b5e3-759a50bb28f2"
     : "https://checkout.revolut.com/pay/6dc97f1e-4743-4f90-9d25-ddeefb898d6b",
 };
+
+// Klickmessung (Vercel Hobby hat keine Custom Events): Kauf-Knöpfe gehen über /go/<key>,
+// das zählt als Seitenaufruf und leitet dann zum Revolut-Checkout weiter.
+export function toGo(url: string): string {
+  const key = (Object.keys(PAY_LINKS) as (keyof typeof PAY_LINKS)[]).find((k) => PAY_LINKS[k] === url);
+  return key ? `/go/${key}` : url;
+}

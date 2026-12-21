@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { money, PAY_LINKS } from "@/lib/currency";
+import { money, PAY_LINKS, toGo } from "@/lib/currency";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -231,7 +231,7 @@ export function PremierPassSection() {
                     variant="outline"
                     size="sm"
                     className="w-full"
-                    onClick={() => window.open(PAY_LINKS.insider, "_blank", "noopener,noreferrer")}
+                    onClick={() => window.open(toGo(PAY_LINKS.insider), "_blank", "noopener,noreferrer")}
                     data-testid="button-premier-upgrade"
                   >
                     <Crown className="mr-2 h-3.5 w-3.5" />

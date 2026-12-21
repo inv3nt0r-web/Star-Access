@@ -11,6 +11,7 @@ import Privacy from "@/pages/privacy";
 import Contact from "@/pages/contact";
 import About from "@/pages/about";
 import De from "@/pages/de";
+import Go from "@/pages/go";
 
 function Router() {
   return (
@@ -21,6 +22,7 @@ function Router() {
       <Route path="/contact" component={Contact} />
       <Route path="/about" component={About} />
       <Route path="/de" component={De} />
+      <Route path="/go/:key" component={Go} />
       <Route component={NotFound} />
     </Switch>
   );

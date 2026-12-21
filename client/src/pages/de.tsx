@@ -7,7 +7,7 @@ import { ChevronDown, Check } from "lucide-react";
 const heroBackground = "/images/hero-la.jpg";
 const productImage = "/images/jb5-hero.jpg";
 
-const VORBESTELLEN_LINK = "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960";
+const VORBESTELLEN_LINK = "/go/earlyBirdDe"; // zählt als Seitenaufruf, leitet zu Revolut (EUR) weiter
 
 const schritte = [
   { nr: "1", titel: "Befüllen", text: "Kräuter, Filter und Wasser rein. Deckel zu.", bild: "/images/jb5-step-load-v3.jpg", alt: "JB5 mit geöffnetem Glasdeckel beim Befüllen" },
