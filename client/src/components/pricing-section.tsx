@@ -320,7 +320,7 @@ export function PricingSection() {
               We're building a California Founding Retail Partner program: a small crew of dispensaries and specialty retailers who get priority first-batch allocation, launch partner pricing, and first access to our co-branded edition.
             </p>
             <p className="text-xs text-muted-foreground/70 mb-6">
-              One store per area. 25 units from the first batch at launch partner pricing, reserved with a 20% deposit. Fully refundable until production starts.
+              No upfront payment required. A letter of intent is all we need to reserve your allocation.
             </p>
             <Button
               variant="outline"
