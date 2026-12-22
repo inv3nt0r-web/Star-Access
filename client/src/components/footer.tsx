@@ -86,6 +86,27 @@ export function Footer() {
                 Manual vs Automatic
               </a>
               <a
+                href="/electric-rolling-machine"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-electric"
+              >
+                Electric Rolling Machine
+              </a>
+              <a
+                href="/pre-roll-machine-for-home"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-home-machine"
+              >
+                Pre-Roll Machine for Home
+              </a>
+              <a
+                href="/de"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-de"
+              >
+                Deutsch
+              </a>
+              <a
                 href="/retail"
                 className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
                 data-testid="link-footer-retail"
