@@ -169,6 +169,85 @@ PAGES.append(dict(
     cta_href="/go/earlyBirdDe", cta_text="Für 149 € vorbestellen",
 ))
 
+PAGES.append(dict(
+    slug="pre-roll-machine-for-home", lang="en", image="jb5-step-load-v3.jpg",
+    title="Pre-Roll Machine for Home: one button, regular papers | JB5 by STARACCES",
+    desc="Looking for a pre-roll machine for home use? JB5 grinds, mixes and rolls in one small closed device, with regular papers and filters. Early bird $149.",
+    h1="A pre-roll machine for your home",
+    body="""<img src="/images/jb5-step-load-v3.jpg" alt="Filling JB5 at home" loading="eager">
+<p>Pre-roll machines used to be big, loud and made for production floors. <strong>JB5</strong> brings the idea home: a compact, fully automatic machine that grinds, mixes and rolls in one closed device. Add your blend, press once, done.</p>
+<h2>Why a home pre-roll machine</h2>
+<p>Rolling by hand takes practice, time and a clean table. Results change every time. With a machine at home you get the same roll for every session with friends, and nobody has to be the one who rolls.</p>
+<h2>What to look for</h2>
+<p><strong>Steps it takes over:</strong> many devices only fill a pre-made cone, so you still grind and prepare by hand. JB5 does grinding, mixing and rolling.<br>
+<strong>Consumables:</strong> some machines need special cones or capsules. JB5 uses regular papers and regular filters.<br>
+<strong>Size and mess:</strong> JB5 works in one closed device, so the table stays clean.</p>
+<h2>Where JB5 stands</h2>
+<p>Designed in Berlin, launching in Los Angeles. The real prototype is in final assembly; the production design may differ. The first production batch is planned for 2027.</p>""" + VIDEO_EN + """
+<h2>Early bird pre-order</h2>
+<p><strong>$149</strong>, refundable until production starts. Card, Apple Pay, Google Pay or bank transfer through a Revolut checkout.</p>""",
+    faq=[("Is there a pre-roll machine for home use?", "Yes. JB5 is a compact, fully automatic machine for home that grinds, mixes and rolls after one button press."),
+         ("Do I need pre-made cones?", "No. JB5 rolls with regular papers and regular filters."),
+         ("How much does JB5 cost?", "The early bird pre-order price is $149, refundable until production starts."),
+         ("Who is JB5 for?", "Adults 21+ who want consistent rolls at home without doing it by hand.")],
+    related=[("automatic-rolling-machine", "JB5 automatic rolling machine"), ("electric-rolling-machine", "Electric rolling machines explained"), ("rolling-machine-types", "Manual vs electric vs automatic")],
+    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+))
+
+PAGES.append(dict(
+    slug="electric-rolling-machine", lang="en", image="jb5-real-34-top.jpg",
+    title="Electric Rolling Machine: what it does and what JB5 does more | STARACCES",
+    desc="Electric rolling machines fill a tube with a motor. JB5 goes further: it grinds, mixes and rolls automatically with regular papers and filters. Pre-order $149.",
+    h1="Electric rolling machine or fully automatic?",
+    body="""<img src="/images/jb5-real-34-top.jpg" alt="JB5 real prototype from above" loading="eager">
+<p>If you search for an electric rolling machine, you probably want less hand work. Good idea. But "electric" can mean very different things.</p>
+<h2>What a typical electric rolling machine does</h2>
+<p>Most electric machines are fillers. A small motor pushes prepared material into a pre-made tube or cone. Grinding, mixing and filling the hopper are still your job, and you are tied to the tube format the machine accepts.</p>
+<h2>What a fully automatic machine does</h2>
+<p><a href="/automatic-rolling-machine">JB5</a> is electric too, but it takes over every step: it grinds, mixes and rolls in one closed device after one button press. It uses regular papers and regular filters, no special tubes.</p>
+<table><tr><th></th><th>Electric filler</th><th>JB5</th></tr>
+<tr><td>Grinding</td><td>you, separate grinder</td><td>built in</td></tr>
+<tr><td>Mixing</td><td>you</td><td>built in</td></tr>
+<tr><td>Rolling</td><td>fills a pre-made tube</td><td>rolls with regular papers</td></tr>
+<tr><td>Buttons</td><td>usually several steps</td><td>one button</td></tr></table>""" + VIDEO_EN,
+    faq=[("Is JB5 an electric rolling machine?", "Yes, and more: it is fully automatic. It grinds, mixes and rolls in one closed device."),
+         ("Do electric rolling machines need special tubes?", "Many fillers do. JB5 uses regular papers and regular filters."),
+         ("When can I get JB5?", "The first production batch is planned for 2027. Early bird pre-order is $149, refundable until production starts.")],
+    related=[("automatic-rolling-machine", "JB5 automatic rolling machine"), ("pre-roll-machine-for-home", "Pre-roll machine for home"), ("rolling-machine-types", "Manual vs electric vs automatic")],
+    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+))
+
+PAGES.append(dict(
+    slug="de/elektrische-drehmaschine", lang="de", image="jb5-real-34-side.jpg",
+    title="Elektrische Drehmaschine oder vollautomatisch? JB5 | STARACCES",
+    desc="Elektrische Drehmaschinen stopfen meist nur Hülsen. JB5 mahlt, mischt und dreht vollautomatisch mit normalen Papers und Filtern. Vorbestellung 149 €.",
+    h1="Elektrische Drehmaschine: was sie kann und was JB5 mehr kann",
+    body="""<img src="/images/jb5-real-34-side.jpg" alt="JB5 echter Prototyp" loading="eager">
+<p>Wer eine elektrische Drehmaschine sucht, will weniger Handarbeit. Aber elektrisch heißt meistens nur: Ein Motor stopft vorbereitetes Material in eine fertige Hülse.</p>
+<h2>Elektrische Stopfmaschine</h2>
+<p>Mahlen, mischen und einfüllen machst du weiter selbst. Und du brauchst die passenden Hülsen.</p>
+<h2>Vollautomatisch: JB5</h2>
+<p><a href="/de/automatische-drehmaschine">JB5</a> übernimmt jeden Schritt: mahlen, mischen, drehen in einem geschlossenen Gerät, ein Knopf. Mit normalen Papers und normalen Filtern.</p>
+<table><tr><th></th><th>Elektrische Stopfmaschine</th><th>JB5</th></tr>
+<tr><td>Mahlen</td><td>du, extra Grinder</td><td>eingebaut</td></tr>
+<tr><td>Mischen</td><td>du</td><td>eingebaut</td></tr>
+<tr><td>Drehen</td><td>stopft fertige Hülse</td><td>dreht mit normalen Papers</td></tr></table>""" + VIDEO_DE + """
+<h2>Vorbestellen</h2>
+<p>Early-Bird-Preis <strong>149 €</strong>, bis zum Produktionsstart erstattbar. Erste Produktionscharge für 2027 geplant.</p>""",
+    faq=[("Ist JB5 eine elektrische Drehmaschine?", "Ja, und vollautomatisch: JB5 mahlt, mischt und dreht in einem Gerät auf Knopfdruck."),
+         ("Brauche ich Hülsen?", "Nein. JB5 nimmt normale Papers und normale Filter."),
+         ("Was kostet JB5?", "Der Early-Bird-Preis ist 149 €, bis zum Produktionsstart erstattbar.")],
+    related=[("de/automatische-drehmaschine", "Die vollautomatische Drehmaschine"), ("de", "Deutsche Startseite"), ("electric-rolling-machine", "English")],
+    cta_href="/go/earlyBirdDe", cta_text="Für 149 € vorbestellen",
+))
+
+# interne Links von den alten Seiten auf die neuen
+for p in PAGES:
+    if p["slug"] in ("automatic-rolling-machine", "rolling-machine-types"):
+        p["related"] = p["related"] + [("pre-roll-machine-for-home", "Pre-roll machine for home"), ("electric-rolling-machine", "Electric rolling machine")]
+    if p["slug"] == "de/automatische-drehmaschine":
+        p["related"] = p["related"] + [("de/elektrische-drehmaschine", "Elektrische Drehmaschine")]
+
 if __name__ == "__main__":
     for p in PAGES:
         print(page(**p))
