@@ -34,7 +34,7 @@ const mehr = [
   {
     frage: "Was bekomme ich bei der Vorbestellung?",
     antwort:
-      "Ein JB5 aus der ersten Serie, bevorzugten Versand, 1 Jahr Garantie, Updates zur Entwicklung bis zur Auslieferung und Kundenservice ohne Ablaufdatum. Bezahlt wird sicher über Stripe.",
+      "Ein JB5 aus der ersten Serie, bevorzugten Versand, 1 Jahr Garantie, Updates zur Entwicklung bis zur Auslieferung und Kundenservice ohne Ablaufdatum. Bezahlt wird sicher über Revolut: Karte, Apple Pay, Google Pay oder Überweisung. Bis zum Produktionsstart bekommst du dein Geld auf Wunsch zurück.",
   },
   {
     frage: "Gibt es noch andere Pakete?",

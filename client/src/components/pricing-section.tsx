@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
-import { money, moneyText, PAY_LINKS, toGo } from "@/lib/currency";
+import { money, moneyText, PAY_LINKS, toGo, EURO } from "@/lib/currency";
 import { Check, ExternalLink, Crown, Zap, Star, Briefcase, Gem, Store } from "lucide-react";
 
 const timeline = [
@@ -292,7 +292,7 @@ export function PricingSection() {
           className="mt-12 text-center"
         >
           <p className="text-xs text-muted-foreground/50">
-            All payments are securely processed through Stripe. Non-refundable, fully transferable. Prices in USD.
+            Secure checkout by Revolut: card, Apple Pay, Google Pay or bank transfer. Refundable until production starts. Prices in {EURO ? "EUR" : "USD"}.
           </p>
         </motion.div>
 
