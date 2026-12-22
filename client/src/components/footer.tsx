@@ -72,6 +72,27 @@ export function Footer() {
                 Contact
               </Link>
               <a
+                href="/automatic-rolling-machine"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-automatic"
+              >
+                Automatic Rolling Machine
+              </a>
+              <a
+                href="/rolling-machine-types"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-types"
+              >
+                Manual vs Automatic
+              </a>
+              <a
+                href="/retail"
+                className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
+                data-testid="link-footer-retail"
+              >
+                For Stores
+              </a>
+              <a
                 href="https://www.freistars.com/"
                 className="text-xs text-muted-foreground hover-elevate active-elevate-2 px-1 py-0.5 rounded-md"
                 data-testid="link-footer-freistars"
