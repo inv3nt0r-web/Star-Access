@@ -320,11 +320,11 @@ export function PricingSection() {
               We're building a California Founding Retail Partner program: a small crew of dispensaries and specialty retailers who get priority first-batch allocation, launch partner pricing, and first access to our co-branded edition.
             </p>
             <p className="text-xs text-muted-foreground/70 mb-6">
-              No upfront payment required. A letter of intent is all we need to reserve your allocation.
+              For stores only. Small first batch. Tell us about your store and we'll get back to you personally.
             </p>
             <Button
               variant="outline"
-              onClick={() => window.open("mailto:info@staracces.com?subject=Retail Partner Inquiry â JB5 Founding Partner Program", "_blank")}
+              onClick={() => window.open("mailto:info@staracces.com?subject=Store inquiry: JB5", "_blank")}
             >
               Contact Us for Wholesale Pricing
               <ExternalLink className="ml-2 h-3.5 w-3.5" />

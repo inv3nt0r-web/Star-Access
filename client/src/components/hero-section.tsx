@@ -44,7 +44,7 @@ export function HeroSection() {
             </h1>
 
             <p className="text-base lg:text-lg text-white/60 max-w-md mx-auto lg:mx-0 mb-10 leading-relaxed" data-testid="text-hero-description">
-              The first fully automatic rolling machine. Your blend, rolled the same way every time. Fill it, press it, pass it on.
+              The rolling machine that rolls, not stuffs. Your blend, your ratio. Fill it, press it, pass it on.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">

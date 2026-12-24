@@ -9,6 +9,7 @@ import { FounderSection } from "@/components/founder-section";
 import { PricingSection } from "@/components/pricing-section";
 import { LifestyleSection } from "@/components/lifestyle-section";
 import { Footer } from "@/components/footer";
+import { FirstRollSection } from "@/components/first-roll-section";
 import { PrototypeGallery } from "@/components/prototype-gallery";
 
 export default function Landing() {
@@ -31,6 +32,7 @@ export default function Landing() {
       <Header />
       <main id="main-content" role="main">
         <HeroSection />
+        <FirstRollSection />
         <PrototypeGallery id="real" label="The real thing" heading="It's real. Not a render." note="Real prototype, final assembly in progress. Production design may differ." />
         <div className="la-warm">
         <VideoShowcaseSection />
