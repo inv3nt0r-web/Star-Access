@@ -43,8 +43,11 @@ export function HeroSection() {
               More you.
             </h1>
 
-            <p className="text-base lg:text-lg text-white/60 max-w-md mx-auto lg:mx-0 mb-10 leading-relaxed" data-testid="text-hero-description">
-              The rolling machine that rolls, not stuffs. Your blend, your ratio. Fill it, press it, pass it on.
+            <p className="text-xl lg:text-2xl font-semibold text-white max-w-md mx-auto lg:mx-0 mb-3 leading-snug" data-testid="text-hero-what">
+              JB5 is a machine that rolls for you.
+            </p>
+            <p className="text-base lg:text-lg text-white/70 max-w-md mx-auto lg:mx-0 mb-10 leading-relaxed" data-testid="text-hero-description">
+              Add your flower or tobacco, papers and filters, press the button. Built to roll in real paper, not stuff a ready-made tube. For everyone who never got the hang of rolling.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">

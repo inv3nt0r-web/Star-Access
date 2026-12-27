@@ -106,8 +106,11 @@ export default function De() {
                 <br />
                 Mehr du.
               </h1>
+              <p className="text-xl lg:text-2xl font-semibold text-white max-w-md mx-auto lg:mx-0 mb-3 leading-snug">
+                Die JB5 ist eine Maschine, die für dich dreht.
+              </p>
               <p className="text-lg text-white/70 max-w-md mx-auto lg:mx-0 mb-10">
-                Die erste vollautomatische Drehmaschine. Befüllen, Knopf drücken, fertig.
+                Mischung, Papers und Filter rein, Knopf drücken. Gebaut, um in echtes Papier zu drehen, statt eine fertige Hülse zu stopfen. Für alle, denen Drehen nie lag.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
                 <Button size="lg" onClick={() => scrollTo("vorbestellen")}>Jetzt vorbestellen</Button>
