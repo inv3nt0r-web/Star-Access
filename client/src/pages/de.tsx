@@ -2,6 +2,7 @@ import { LifestyleSection } from "@/components/lifestyle-section";
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
+import { BuyBar } from "@/components/buy-bar";
 import { PrototypeGallery } from "@/components/prototype-gallery";
 import { ChevronDown, Check } from "lucide-react";
 const heroBackground = "/images/hero-la.jpg";
@@ -113,11 +114,12 @@ export default function De() {
                 Mischung, Papers und Filter rein, Knopf drücken. Gebaut, um in echtes Papier zu drehen, statt eine fertige Hülse zu stopfen. Für alle, denen Drehen nie lag.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-                <Button size="lg" onClick={() => scrollTo("vorbestellen")}>Jetzt vorbestellen</Button>
+                <Button size="lg" asChild><a href={VORBESTELLEN_LINK}>JB5 vorbestellen · 149 €</a></Button>
                 <Button size="lg" variant="outline" className="border-white/15 text-white bg-white/5" onClick={() => scrollTo("so-gehts")}>
                   So geht's <ChevronDown className="ml-2 h-4 w-4" />
                 </Button>
               </div>
+              <p className="mt-4 text-xs text-white/60">Bis zum Produktionsstart erstattbar. Erste Serie für 2027 geplant.</p>
             </div>
             <div className="flex flex-col items-center">
               <img src={productImage} alt="JB5 vollautomatische Drehmaschine mit goldenem Lichtring" className="max-h-[480px] w-auto object-contain rounded-2xl shadow-2xl" />
@@ -217,6 +219,7 @@ export default function De() {
       </div>
       </main>
       <Footer />
+      <BuyBar href={VORBESTELLEN_LINK} label="JB5 vorbestellen · 149 €" note="Bis zum Produktionsstart erstattbar." pricingId="vorbestellen" />
     </div>
   );
 }

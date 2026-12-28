@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 import { motion } from "framer-motion";
+import { money, PAY_LINKS, toGo } from "@/lib/currency";
 const heroBackground = "/images/hero-la.jpg";
 const productImage = "/images/jb5-hero.jpg";
 
@@ -51,12 +52,8 @@ export function HeroSection() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-              <Button
-                size="lg"
-                onClick={() => scrollTo("pricing")}
-                data-testid="button-hero-waitlist"
-              >
-                Get on the First Batch
+              <Button size="lg" asChild data-testid="button-hero-waitlist">
+                <a href={toGo(PAY_LINKS.earlyBird)}>Pre-order JB5 · {money(149)}</a>
               </Button>
               <Button
                 size="lg"
@@ -69,6 +66,12 @@ export function HeroSection() {
                 <ArrowDown className="ml-2 h-4 w-4" />
               </Button>
             </div>
+            <p className="mt-4 text-xs text-white/60" data-testid="text-hero-terms">
+              Refundable until production starts. First batch planned for 2027.{" "}
+              <button onClick={() => scrollTo("pricing")} className="underline underline-offset-2 hover:text-white">
+                See all options
+              </button>
+            </p>
           </motion.div>
 
           <motion.div

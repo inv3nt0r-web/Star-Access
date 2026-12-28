@@ -9,6 +9,8 @@ import { FounderSection } from "@/components/founder-section";
 import { PricingSection } from "@/components/pricing-section";
 import { LifestyleSection } from "@/components/lifestyle-section";
 import { Footer } from "@/components/footer";
+import { BuyBar } from "@/components/buy-bar";
+import { money, PAY_LINKS, toGo } from "@/lib/currency";
 import { FirstRollSection } from "@/components/first-roll-section";
 import { PrototypeGallery } from "@/components/prototype-gallery";
 
@@ -65,6 +67,7 @@ export default function Landing() {
         </div>
       </main>
       <Footer />
+      <BuyBar href={toGo(PAY_LINKS.earlyBird)} label={`Pre-order JB5 · ${money(149)}`} note="Refundable until production starts." pricingId="pricing" />
     </div>
   );
 }

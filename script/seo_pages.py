@@ -93,7 +93,7 @@ PAGES.append(dict(
 """ + VIDEO_EN + """
 <h2>Early bird pre-order</h2>
 <p>The early bird price is <strong>$149</strong>. You can pay by card, Apple Pay, Google Pay or bank transfer through a Revolut checkout. Your pre-order is refundable until production starts.</p>""",
-    faq=[("Is JB5 really fully automatic?", "Yes. JB5 grinds, mixes and rolls in one closed device after you press one button."),
+    faq=[("Is JB5 really fully automatic?", "Yes, that's what JB5 is built for: it grinds, mixes and rolls in one closed device after you press one button. On today's prototype, we're still finishing the last step, the automatic push out."),
          ("Do I need special papers or filters?", "No. JB5 works with regular papers and regular filters."),
          ("How much does JB5 cost?", "The early bird pre-order price is $149. It is refundable until production starts."),
          ("When will JB5 ship?", "The first production batch is planned for 2027. The real prototype is in final assembly.")],
@@ -241,10 +241,44 @@ PAGES.append(dict(
     cta_href="/go/earlyBirdDe", cta_text="Für 149 € vorbestellen",
 ))
 
+PAGES.append(dict(
+    slug="what-is-a-rolling-machine", lang="en", image="jb5-real-front.jpg",
+    title="What Is a Rolling Machine? How It Works, Types and Tips | STARACCES",
+    desc="A rolling machine turns loose blend, a paper and a filter into an even roll. How it works, which types exist and what to look for before you buy.",
+    h1="What is a rolling machine?",
+    body="""<p><strong>A rolling machine is a device that turns loose blend, a paper and a filter into an even roll, so you do not have to roll by hand.</strong> Some are small and manual, some use a motor, and some take over the preparation too.</p>
+<p><a class="cta" href="/go/earlyBird">Pre-order JB5 for $149</a></p>
+<img src="/images/jb5-real-front.jpg" alt="JB5 rolling machine by STARACCES, real prototype" loading="eager">
+<h2>How does a rolling machine work?</h2>
+<ol><li><strong>Prepare:</strong> the blend is ground so it packs evenly.</li>
+<li><strong>Load:</strong> blend, paper and filter go into the machine.</li>
+<li><strong>Roll:</strong> the machine shapes the blend and wraps the paper around it.</li>
+<li><strong>Take it out:</strong> your roll is ready.</li></ol>
+<p>On most machines you do the first two steps yourself. The difference between the types is how much of the work is left for you.</p>
+<h2>Which types are there?</h2>
+<p><strong>Manual rollers</strong> are small and cheap. You grind, fill and turn them by hand. <strong>Electric fillers</strong> use a motor to push blend into a ready-made tube. <strong>Automatic rolling machines</strong> also take over grinding and mixing. Here is the full <a href="/rolling-machine-types">comparison of manual, electric and automatic machines</a>.</p>
+<h2>Rolling or stuffing: what is the difference?</h2>
+<p>A filler stuffs a tube that is already glued. A rolling machine wraps a flat paper around the blend, the way you would by hand. If you like your regular papers, look for a machine that really rolls.</p>
+<h2>What to look for before you buy</h2>
+<ul><li>Does it use regular papers and filters, or only special tubes?</li>
+<li>Do you still need a separate grinder?</li>
+<li>How many steps are left for you?</li>
+<li>Can you see the real device working?</li></ul>
+<h2>Where JB5 fits in</h2>
+<p><a href="/automatic-rolling-machine">JB5 by STARACCES</a> is built to grind, mix and roll in one closed device, with regular papers and regular filters. It is a real prototype today, and we are still finishing the last step, the automatic push out. The first production batch is planned for 2027. The early bird price is $149, refundable until production starts.</p>
+""" + VIDEO_EN,
+    faq=[("What does a rolling machine do?", "It turns loose blend, a paper and a filter into an even roll, so you do not have to roll by hand."),
+         ("Is a rolling machine easier than rolling by hand?", "For most beginners, yes. The machine does the shaping, which is the part that takes the most practice."),
+         ("Do rolling machines work with regular papers?", "Many do, but electric fillers often need ready-made tubes. JB5 is built for regular papers and regular filters."),
+         ("How much does JB5 cost?", "The early bird pre-order price is $149. It is refundable until production starts.")],
+    related=[("rolling-machine-types", "Manual vs electric vs automatic"), ("automatic-rolling-machine", "JB5 automatic rolling machine"), ("electric-rolling-machine", "Electric rolling machine"), ("pre-roll-machine-for-home", "Pre-roll machine for home")],
+    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+))
+
 # interne Links von den alten Seiten auf die neuen
 for p in PAGES:
     if p["slug"] in ("automatic-rolling-machine", "rolling-machine-types"):
-        p["related"] = p["related"] + [("pre-roll-machine-for-home", "Pre-roll machine for home"), ("electric-rolling-machine", "Electric rolling machine")]
+        p["related"] = p["related"] + [("pre-roll-machine-for-home", "Pre-roll machine for home"), ("electric-rolling-machine", "Electric rolling machine"), ("what-is-a-rolling-machine", "What is a rolling machine?")]
     if p["slug"] == "de/automatische-drehmaschine":
         p["related"] = p["related"] + [("de/elektrische-drehmaschine", "Elektrische Drehmaschine")]
 
