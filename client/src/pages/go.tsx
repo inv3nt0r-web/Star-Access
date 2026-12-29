@@ -4,7 +4,7 @@ import { PAY_LINKS } from "@/lib/currency";
 
 export default function Go() {
   const { key } = useParams<{ key: string }>();
-  const links: Record<string, string> = { ...PAY_LINKS, earlyBirdDe: "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960", coolnerd: "https://checkout.revolut.com/pay/407c0807-edd2-451f-b3ea-da556ec2b671", dabba: "https://checkout.revolut.com/pay/16e68d34-6278-415f-a9f4-b44f51e74796" };
+  const links: Record<string, string> = { ...PAY_LINKS, earlyBirdDe: "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960", coolnerd: "https://checkout.revolut.com/pay/407c0807-edd2-451f-b3ea-da556ec2b671", dabba: "https://checkout.revolut.com/pay/16e68d34-6278-415f-a9f4-b44f51e74796", eddie: "https://checkout.revolut.com/pay/94737d00-0823-4c0c-998d-3d95e76519be" };
   const target = links[key ?? ""];
   useEffect(() => {
     const t = setTimeout(() => window.location.replace(target ?? "/"), 900);
