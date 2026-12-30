@@ -67,7 +67,7 @@ export function HeroSection() {
               </Button>
             </div>
             <p className="mt-4 text-sm font-semibold text-white" data-testid="text-hero-price">
-              First Edition. Only 100 units. Early price {money(149)}, going up to {money(199)}.
+              First Edition. Early price {money(149)}, going up to {money(199)}.
             </p>
             <p className="mt-1 text-xs text-white/60" data-testid="text-hero-terms">
               Refundable until production starts. First batch planned for 2027.{" "}
