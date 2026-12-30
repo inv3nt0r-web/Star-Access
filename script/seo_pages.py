@@ -27,7 +27,7 @@ def page(slug, lang, title, desc, h1, body, faq, related, cta_href, cta_text, im
     ld = [
         {"@context": "https://schema.org", "@type": "Product", "name": "JB5", "brand": {"@type": "Brand", "name": "STARACCES"},
          "description": desc, "image": f"{SITE}/images/{image}", "url": url,
-         "offers": {"@type": "Offer", "price": "149", "priceCurrency": "USD" if lang == "en" else "EUR",
+         "offers": {"@type": "Offer", "price": "199", "priceCurrency": "USD" if lang == "en" else "EUR",
                     "availability": "https://schema.org/PreOrder", "url": url}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
@@ -80,7 +80,7 @@ PAGES = []
 PAGES.append(dict(
     slug="automatic-rolling-machine", lang="en", image="jb5-real-34-side.jpg",
     title="Automatic Rolling Machine: JB5 grinds, mixes and rolls | STARACCES",
-    desc="JB5 is a fully automatic rolling machine. It grinds, mixes and rolls in one closed device with regular papers and filters. Early bird pre-order $149.",
+    desc="JB5 is a fully automatic rolling machine. It grinds, mixes and rolls in one closed device with regular papers and filters. Pre-order $199.",
     h1="The fully automatic rolling machine",
     body="""<img src="/images/jb5-real-34-side.jpg" alt="JB5 automatic rolling machine, real prototype" loading="eager">
 <p><strong>JB5 by STARACCES</strong> is a fully automatic rolling machine. You add your blend, press one button, and JB5 grinds, mixes and rolls inside one closed device. No hand rolling, no separate grinder, no mess on the table.</p>
@@ -91,14 +91,14 @@ PAGES.append(dict(
 <h2>Where JB5 stands today</h2>
 <p>JB5 is designed in Berlin and made for the US market, with launch in Los Angeles. The real prototype is in final assembly; the production design may differ. The first production batch is planned for 2027.</p>
 """ + VIDEO_EN + """
-<h2>Early bird pre-order</h2>
-<p>The early bird price is <strong>$149</strong>. You can pay by card, Apple Pay, Google Pay or bank transfer through a Revolut checkout. Your pre-order is refundable until production starts.</p>""",
+<h2>Pre-order</h2>
+<p>The pre-order price is <strong>$199</strong>. You can pay by card, Apple Pay, Google Pay or bank transfer through a Revolut checkout. Your pre-order is refundable until production starts.</p>""",
     faq=[("Is JB5 really fully automatic?", "Yes, that's what JB5 is built for: it grinds, mixes and rolls in one closed device after you press one button. On today's prototype, we're still finishing the last step, the automatic push out."),
          ("Do I need special papers or filters?", "No. JB5 works with regular papers and regular filters."),
-         ("How much does JB5 cost?", "The early bird pre-order price is $149. It is refundable until production starts."),
+         ("How much does JB5 cost?", "The pre-order price is $199. It is refundable until production starts."),
          ("When will JB5 ship?", "The first production batch is planned for 2027. The real prototype is in final assembly.")],
     related=[("rolling-machine-types", "Manual vs electric vs automatic"), ("retail", "For stores and dispensaries"), ("de/automatische-drehmaschine", "Deutsch")],
-    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+    cta_href="/go/earlyBird", cta_text="Pre-order for $199",
 ))
 
 PAGES.append(dict(
@@ -148,7 +148,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     slug="de/automatische-drehmaschine", lang="de", image="jb5-real-front.jpg",
     title="Automatische Drehmaschine JB5: mahlt, mischt und dreht | STARACCES",
-    desc="JB5 ist die erste vollautomatische Drehmaschine aus Berlin. Mahlen, mischen und drehen in einem Gerät, mit normalen Papers und Filtern. Vorbestellung 149 €.",
+    desc="JB5 ist die erste vollautomatische Drehmaschine aus Berlin. Mahlen, mischen und drehen in einem Gerät, mit normalen Papers und Filtern. Vorbestellung 199 €.",
     h1="Die vollautomatische Drehmaschine aus Berlin",
     body="""<img src="/images/jb5-real-front.jpg" alt="JB5 vollautomatische Drehmaschine, echter Prototyp" loading="eager">
 <p><strong>JB5 von STARACCES</strong> ist eine vollautomatische Drehmaschine. Mischung rein, ein Knopf, und JB5 mahlt, mischt und dreht in einem geschlossenen Gerät. Kein Grinder, kein Krümeln, kein Üben.</p>
@@ -160,19 +160,19 @@ PAGES.append(dict(
 <p>Entwickelt in Berlin, Marktstart in Los Angeles. Der echte Prototyp ist in der Endmontage, das Seriendesign kann abweichen. Die erste Produktionscharge ist für 2027 geplant.</p>
 """ + VIDEO_DE + """
 <h2>Vorbestellen</h2>
-<p>Early-Bird-Preis <strong>149 €</strong>, zahlbar per Karte, Apple Pay, Google Pay oder Überweisung über Revolut. Bis zum Produktionsstart erstattbar.</p>""",
+<p>Vorbestellpreis <strong>199 €</strong>, zahlbar per Karte, Apple Pay, Google Pay oder Überweisung über Revolut. Bis zum Produktionsstart erstattbar.</p>""",
     faq=[("Ist JB5 wirklich vollautomatisch?", "Ja. JB5 mahlt, mischt und dreht in einem geschlossenen Gerät auf Knopfdruck."),
          ("Brauche ich spezielle Papers?", "Nein. JB5 funktioniert mit normalen Papers und normalen Filtern."),
-         ("Was kostet JB5?", "Der Early-Bird-Preis ist 149 €. Bis zum Produktionsstart erstattbar."),
+         ("Was kostet JB5?", "Der Vorbestellpreis ist 199 €. Bis zum Produktionsstart erstattbar."),
          ("Wann wird geliefert?", "Die erste Produktionscharge ist für 2027 geplant.")],
     related=[("automatic-rolling-machine", "English"), ("de", "Deutsche Startseite")],
-    cta_href="/go/earlyBirdDe", cta_text="Für 149 € vorbestellen",
+    cta_href="/go/earlyBirdDe", cta_text="Für 199 € vorbestellen",
 ))
 
 PAGES.append(dict(
     slug="pre-roll-machine-for-home", lang="en", image="jb5-step-load-v3.jpg",
     title="Pre-Roll Machine for Home: one button, regular papers | JB5 by STARACCES",
-    desc="Looking for a pre-roll machine for home use? JB5 grinds, mixes and rolls in one small closed device, with regular papers and filters. Early bird $149.",
+    desc="Looking for a pre-roll machine for home use? JB5 grinds, mixes and rolls in one small closed device, with regular papers and filters. Pre-order $199.",
     h1="A pre-roll machine for your home",
     body="""<img src="/images/jb5-step-load-v3.jpg" alt="Filling JB5 at home" loading="eager">
 <p>Pre-roll machines used to be big, loud and made for production floors. <strong>JB5</strong> brings the idea home: a compact, fully automatic machine that grinds, mixes and rolls in one closed device. Add your blend, press once, done.</p>
@@ -184,20 +184,20 @@ PAGES.append(dict(
 <strong>Size and mess:</strong> JB5 works in one closed device, so the table stays clean.</p>
 <h2>Where JB5 stands</h2>
 <p>Designed in Berlin, launching in Los Angeles. The real prototype is in final assembly; the production design may differ. The first production batch is planned for 2027.</p>""" + VIDEO_EN + """
-<h2>Early bird pre-order</h2>
-<p><strong>$149</strong>, refundable until production starts. Card, Apple Pay, Google Pay or bank transfer through a Revolut checkout.</p>""",
+<h2>Pre-order</h2>
+<p><strong>$199</strong>, refundable until production starts. Card, Apple Pay, Google Pay or bank transfer through a Revolut checkout.</p>""",
     faq=[("Is there a pre-roll machine for home use?", "Yes. JB5 is a compact, fully automatic machine for home that grinds, mixes and rolls after one button press."),
          ("Do I need pre-made cones?", "No. JB5 rolls with regular papers and regular filters."),
-         ("How much does JB5 cost?", "The early bird pre-order price is $149, refundable until production starts."),
+         ("How much does JB5 cost?", "The pre-order price is $199, refundable until production starts."),
          ("Who is JB5 for?", "Adults 21+ who want consistent rolls at home without doing it by hand.")],
     related=[("automatic-rolling-machine", "JB5 automatic rolling machine"), ("electric-rolling-machine", "Electric rolling machines explained"), ("rolling-machine-types", "Manual vs electric vs automatic")],
-    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+    cta_href="/go/earlyBird", cta_text="Pre-order for $199",
 ))
 
 PAGES.append(dict(
     slug="electric-rolling-machine", lang="en", image="jb5-real-34-top.jpg",
     title="Electric Rolling Machine: what it does and what JB5 does more | STARACCES",
-    desc="Electric rolling machines fill a tube with a motor. JB5 goes further: it grinds, mixes and rolls automatically with regular papers and filters. Pre-order $149.",
+    desc="Electric rolling machines fill a tube with a motor. JB5 goes further: it grinds, mixes and rolls automatically with regular papers and filters. Pre-order $199.",
     h1="Electric rolling machine or fully automatic?",
     body="""<img src="/images/jb5-real-34-top.jpg" alt="JB5 real prototype from above" loading="eager">
 <p>If you search for an electric rolling machine, you probably want less hand work. Good idea. But "electric" can mean very different things.</p>
@@ -212,15 +212,15 @@ PAGES.append(dict(
 <tr><td>Buttons</td><td>usually several steps</td><td>one button</td></tr></table>""" + VIDEO_EN,
     faq=[("Is JB5 an electric rolling machine?", "Yes, and more: it is fully automatic. It grinds, mixes and rolls in one closed device."),
          ("Do electric rolling machines need special tubes?", "Many fillers do. JB5 uses regular papers and regular filters."),
-         ("When can I get JB5?", "The first production batch is planned for 2027. Early bird pre-order is $149, refundable until production starts.")],
+         ("When can I get JB5?", "The first production batch is planned for 2027. Pre-order is $199, refundable until production starts.")],
     related=[("automatic-rolling-machine", "JB5 automatic rolling machine"), ("pre-roll-machine-for-home", "Pre-roll machine for home"), ("rolling-machine-types", "Manual vs electric vs automatic")],
-    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+    cta_href="/go/earlyBird", cta_text="Pre-order for $199",
 ))
 
 PAGES.append(dict(
     slug="de/elektrische-drehmaschine", lang="de", image="jb5-real-34-side.jpg",
     title="Elektrische Drehmaschine oder vollautomatisch? JB5 | STARACCES",
-    desc="Elektrische Drehmaschinen stopfen meist nur Hülsen. JB5 mahlt, mischt und dreht vollautomatisch mit normalen Papers und Filtern. Vorbestellung 149 €.",
+    desc="Elektrische Drehmaschinen stopfen meist nur Hülsen. JB5 mahlt, mischt und dreht vollautomatisch mit normalen Papers und Filtern. Vorbestellung 199 €.",
     h1="Elektrische Drehmaschine: was sie kann und was JB5 mehr kann",
     body="""<img src="/images/jb5-real-34-side.jpg" alt="JB5 echter Prototyp" loading="eager">
 <p>Wer eine elektrische Drehmaschine sucht, will weniger Handarbeit. Aber elektrisch heißt meistens nur: Ein Motor stopft vorbereitetes Material in eine fertige Hülse.</p>
@@ -233,12 +233,12 @@ PAGES.append(dict(
 <tr><td>Mischen</td><td>du</td><td>eingebaut</td></tr>
 <tr><td>Drehen</td><td>stopft fertige Hülse</td><td>dreht mit normalen Papers</td></tr></table>""" + VIDEO_DE + """
 <h2>Vorbestellen</h2>
-<p>Early-Bird-Preis <strong>149 €</strong>, bis zum Produktionsstart erstattbar. Erste Produktionscharge für 2027 geplant.</p>""",
+<p>Vorbestellpreis <strong>199 €</strong>, bis zum Produktionsstart erstattbar. Erste Produktionscharge für 2027 geplant.</p>""",
     faq=[("Ist JB5 eine elektrische Drehmaschine?", "Ja, und vollautomatisch: JB5 mahlt, mischt und dreht in einem Gerät auf Knopfdruck."),
          ("Brauche ich Hülsen?", "Nein. JB5 nimmt normale Papers und normale Filter."),
-         ("Was kostet JB5?", "Der Early-Bird-Preis ist 149 €, bis zum Produktionsstart erstattbar.")],
+         ("Was kostet JB5?", "Der Vorbestellpreis ist 199 €, bis zum Produktionsstart erstattbar.")],
     related=[("de/automatische-drehmaschine", "Die vollautomatische Drehmaschine"), ("de", "Deutsche Startseite"), ("electric-rolling-machine", "English")],
-    cta_href="/go/earlyBirdDe", cta_text="Für 149 € vorbestellen",
+    cta_href="/go/earlyBirdDe", cta_text="Für 199 € vorbestellen",
 ))
 
 PAGES.append(dict(
@@ -247,7 +247,7 @@ PAGES.append(dict(
     desc="A rolling machine turns loose blend, a paper and a filter into an even roll. How it works, which types exist and what to look for before you buy.",
     h1="What is a rolling machine?",
     body="""<p><strong>A rolling machine is a device that turns loose blend, a paper and a filter into an even roll, so you do not have to roll by hand.</strong> Some are small and manual, some use a motor, and some take over the preparation too.</p>
-<p><a class="cta" href="/go/earlyBird">Pre-order JB5 for $149</a></p>
+<p><a class="cta" href="/go/earlyBird">Pre-order JB5 for $199</a></p>
 <img src="/images/jb5-real-front.jpg" alt="JB5 rolling machine by STARACCES, real prototype" loading="eager">
 <h2>How does a rolling machine work?</h2>
 <ol><li><strong>Prepare:</strong> the blend is ground so it packs evenly.</li>
@@ -265,14 +265,14 @@ PAGES.append(dict(
 <li>How many steps are left for you?</li>
 <li>Can you see the real device working?</li></ul>
 <h2>Where JB5 fits in</h2>
-<p><a href="/automatic-rolling-machine">JB5 by STARACCES</a> is built to grind, mix and roll in one closed device, with regular papers and regular filters. It is a real prototype today, and we are still finishing the last step, the automatic push out. The first production batch is planned for 2027. The early bird price is $149, refundable until production starts.</p>
+<p><a href="/automatic-rolling-machine">JB5 by STARACCES</a> is built to grind, mix and roll in one closed device, with regular papers and regular filters. It is a real prototype today, and we are still finishing the last step, the automatic push out. The first production batch is planned for 2027. The pre-order price is $199, refundable until production starts.</p>
 """ + VIDEO_EN,
     faq=[("What does a rolling machine do?", "It turns loose blend, a paper and a filter into an even roll, so you do not have to roll by hand."),
          ("Is a rolling machine easier than rolling by hand?", "For most beginners, yes. The machine does the shaping, which is the part that takes the most practice."),
          ("Do rolling machines work with regular papers?", "Many do, but electric fillers often need ready-made tubes. JB5 is built for regular papers and regular filters."),
-         ("How much does JB5 cost?", "The early bird pre-order price is $149. It is refundable until production starts.")],
+         ("How much does JB5 cost?", "The pre-order price is $199. It is refundable until production starts.")],
     related=[("rolling-machine-types", "Manual vs electric vs automatic"), ("automatic-rolling-machine", "JB5 automatic rolling machine"), ("electric-rolling-machine", "Electric rolling machine"), ("pre-roll-machine-for-home", "Pre-roll machine for home")],
-    cta_href="/go/earlyBird", cta_text="Pre-order for $149",
+    cta_href="/go/earlyBird", cta_text="Pre-order for $199",
 ))
 
 # interne Links von den alten Seiten auf die neuen

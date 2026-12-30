@@ -11,7 +11,7 @@ const ROUTES = [
     path: "de",
     lang: "de",
     title: "JB5: Die erste vollautomatische Drehmaschine | STARACCES",
-    desc: "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 149 €.",
+    desc: "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 199 €.",
   },
   {
     path: "about",

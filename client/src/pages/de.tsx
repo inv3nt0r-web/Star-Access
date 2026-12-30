@@ -59,7 +59,7 @@ function useSeoDe() {
     const prevDesc = desc?.getAttribute("content") ?? "";
     desc?.setAttribute(
       "content",
-      "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 149 €.",
+      "JB5 ist die erste vollautomatische Drehmaschine: befüllen, Knopf drücken, fertig. Zerkleinert, mischt und dreht Kräuter und Tabakersatz. Jetzt vorbestellen ab 199 €.",
     );
     const canon = document.querySelector('link[rel="canonical"]');
     const prevCanon = canon?.getAttribute("href") ?? "";
@@ -114,7 +114,7 @@ export default function De() {
                 Mischung, Papers und Filter rein, Knopf drücken. Gebaut, um in echtes Papier zu drehen, statt eine fertige Hülse zu stopfen. Für alle, denen Drehen nie lag.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-                <Button size="lg" asChild><a href={VORBESTELLEN_LINK}>JB5 vorbestellen · 149 €</a></Button>
+                <Button size="lg" asChild><a href={VORBESTELLEN_LINK}>JB5 vorbestellen · 199 €</a></Button>
                 <Button size="lg" variant="outline" className="border-white/15 text-white bg-white/5" onClick={() => scrollTo("so-gehts")}>
                   So geht's <ChevronDown className="ml-2 h-4 w-4" />
                 </Button>
@@ -174,9 +174,9 @@ export default function De() {
         <section id="vorbestellen" className="py-24 bg-card">
           <div className="max-w-xl mx-auto px-6 text-center">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Early Bird</p>
-            <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">149 €</h2>
+            <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">199 €</h2>
             <p className="text-muted-foreground mb-4">Sicher dir dein JB5 aus der ersten Serie zum Vorbestellpreis.</p>
-            <p className="mb-8 inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium"><span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />First Edition · Frühpreis, steigt auf 199 €</p>
+            <p className="mb-8 inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium"><span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />First Edition</p>
             <ul className="text-left inline-block space-y-2 mb-10">
               {["JB5 aus der ersten Serie", "Bevorzugter Versand", "1 Jahr Garantie", "Updates bis zur Auslieferung"].map((p) => (
                 <li key={p} className="flex items-center gap-2"><Check className="h-4 w-4 text-primary" />{p}</li>
@@ -187,7 +187,7 @@ export default function De() {
                 <a href={VORBESTELLEN_LINK} target="_blank" rel="noopener noreferrer">Jetzt vorbestellen</a>
               </Button>
             </div>
-            <p className="text-xs text-muted-foreground mt-4">Begrenzte Stückzahl zum Early-Bird-Preis. Nur ab 18.</p>
+            <p className="text-xs text-muted-foreground mt-4">Begrenzte Stückzahl zum Vorbestellpreis. Nur ab 18.</p>
           </div>
         </section>
 
@@ -219,7 +219,7 @@ export default function De() {
       </div>
       </main>
       <Footer />
-      <BuyBar href={VORBESTELLEN_LINK} label="JB5 vorbestellen · 149 €" note="First Edition. Frühpreis, steigt auf 199 €. Bis zum Produktionsstart erstattbar." pricingId="vorbestellen" />
+      <BuyBar href={VORBESTELLEN_LINK} label="JB5 vorbestellen · 199 €" note="First Edition. Bis zum Produktionsstart erstattbar." pricingId="vorbestellen" />
     </div>
   );
 }

@@ -19,15 +19,15 @@ export function money(n: number): string {
   return EURO ? `${n} €` : `$${n}`;
 }
 
-// Ersetzt "$149" in Texten durch "149 €" für Euro-Besucher.
+// Ersetzt "$199" in Texten durch "199 €" für Euro-Besucher.
 export function moneyText(text: string): string {
   return EURO ? text.replace(/\$(\d+)/g, "$1 €") : text;
 }
 
 export const PAY_LINKS = {
   earlyBird: EURO
-    ? "https://checkout.revolut.com/pay/5491f14c-e414-44c5-8909-0b4f0a2c0960"
-    : "https://checkout.revolut.com/pay/95b6d37d-97c4-4ffb-8332-063ed8badf2b",
+    ? "https://checkout.revolut.com/pay/0fe9ae64-44a4-4966-8c78-032318a1234e"
+    : "https://checkout.revolut.com/pay/f095f820-71d8-4139-9a6e-b40ccb406179",
   insider: EURO
     ? "https://checkout.revolut.com/pay/012b7954-ea60-4a61-ace4-cabccc427f2c"
     : "https://checkout.revolut.com/pay/ecfc2d77-d991-4e80-9b35-b3182c078603",

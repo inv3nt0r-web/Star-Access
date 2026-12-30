@@ -67,7 +67,7 @@ export default function Landing() {
         </div>
       </main>
       <Footer />
-      <BuyBar href={toGo(PAY_LINKS.earlyBird)} label={`Pre-order JB5 · ${money(149)}`} note={`First Edition. Early price, going up to ${money(199)}. Refundable until production starts.`} pricingId="pricing" />
+      <BuyBar href={toGo(PAY_LINKS.earlyBird)} label={`Pre-order JB5 · ${money(199)}`} note={`First Edition. Refundable until production starts.`} pricingId="pricing" />
     </div>
   );
 }

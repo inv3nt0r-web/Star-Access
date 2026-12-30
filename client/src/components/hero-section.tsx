@@ -53,7 +53,7 @@ export function HeroSection() {
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
               <Button size="lg" asChild data-testid="button-hero-waitlist">
-                <a href={toGo(PAY_LINKS.earlyBird)}>Pre-order JB5 · {money(149)}</a>
+                <a href={toGo(PAY_LINKS.earlyBird)}>Pre-order JB5 · {money(199)}</a>
               </Button>
               <Button
                 size="lg"
@@ -67,7 +67,7 @@ export function HeroSection() {
               </Button>
             </div>
             <p className="mt-4 text-sm font-semibold text-white" data-testid="text-hero-price">
-              First Edition. Early price {money(149)}, going up to {money(199)}.
+              First Edition. Pre-order price {money(199)}.
             </p>
             <p className="mt-1 text-xs text-white/60" data-testid="text-hero-terms">
               Refundable until production starts. First batch planned for 2027.{" "}

@@ -15,7 +15,7 @@ const timeline = [
 const tiers = [
   {
     name: "Early Bird",
-    price: 149,
+    price: 199,
     icon: Zap,
     badge: "Pre-Order",
     featured: false,
@@ -27,7 +27,7 @@ const tiers = [
       "Development updates until delivery",
       "Lifetime customer support",
     ],
-    note: "First Edition. Early price $149, going up to $199.",
+    note: "First Edition. Pre-order price $199.",
     url: PAY_LINKS.earlyBird,
     buttonText: "Get on the First Batch",
   },
@@ -39,7 +39,7 @@ const tiers = [
     featured: true,
     description: "Your JB5 plus a seat at the table for the whole build.",
     perks: [
-      "1x JB5 Pre-Order included ($149 value)",
+      "1x JB5 Pre-Order included ($199 value)",
       "Priority shipping + 2-year extended warranty",
       "Monthly insider build reports",
       "Strategic brand partnership updates (US market launch)",
@@ -70,7 +70,7 @@ const tiers = [
       "Behind-the-scenes content & prototypes",
       "Affiliate/Reseller program eligibility",
     ],
-    note: "Device not included (purchase separately at $149)",
+    note: "Device not included (purchase separately at $199)",
     url: PAY_LINKS.insider,
     buttonText: "Get Insider Access",
   },
@@ -84,7 +84,7 @@ const premiumTiers = [
     badge: "Only 10 Spots",
     description: "Partnership-level access. For serious business partners and investors who want deep involvement.",
     perks: [
-      "1x JB5 Pre-Order included ($149 value)",
+      "1x JB5 Pre-Order included ($199 value)",
       "VIP priority shipping (first batch) + 3-year warranty",
       "White-glove customer service",
       "Monthly 1-on-1 calls with founder (15 min)",
@@ -105,7 +105,7 @@ const premiumTiers = [
     badge: "Only 5 Spots",
     description: "The ultimate insider experience. Direct founder access, co-branding, and revenue share potential.",
     perks: [
-      "2x JB5 Pre-Orders included ($298 value)",
+      "2x JB5 Pre-Orders included ($398 value)",
       "Ultra-priority shipping (absolute first) + lifetime warranty",
       "Custom prototype unit with your specs",
       "Direct line to founder (WhatsApp/Signal)",
