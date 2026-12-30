@@ -176,7 +176,7 @@ export default function De() {
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Early Bird</p>
             <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">149 €</h2>
             <p className="text-muted-foreground mb-4">Sicher dir dein JB5 aus der ersten Serie zum Vorbestellpreis.</p>
-            <p className="mb-8 inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium"><span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />Erste Serie limitiert · Vorbestellung offen</p>
+            <p className="mb-8 inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium"><span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />First Edition · nur 100 Geräte · Frühpreis, steigt auf 199 €</p>
             <ul className="text-left inline-block space-y-2 mb-10">
               {["JB5 aus der ersten Serie", "Bevorzugter Versand", "1 Jahr Garantie", "Updates bis zur Auslieferung"].map((p) => (
                 <li key={p} className="flex items-center gap-2"><Check className="h-4 w-4 text-primary" />{p}</li>
@@ -219,7 +219,7 @@ export default function De() {
       </div>
       </main>
       <Footer />
-      <BuyBar href={VORBESTELLEN_LINK} label="JB5 vorbestellen · 149 €" note="Bis zum Produktionsstart erstattbar." pricingId="vorbestellen" />
+      <BuyBar href={VORBESTELLEN_LINK} label="JB5 vorbestellen · 149 €" note="Nur 100 Geräte. Frühpreis, steigt auf 199 €. Bis zum Produktionsstart erstattbar." pricingId="vorbestellen" />
     </div>
   );
 }
